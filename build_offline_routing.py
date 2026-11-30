@@ -274,6 +274,20 @@ valhalla_build_extract -c /work/valhalla.json -v
 ''' % json.dumps(CAR_ONLY)
 
 
+def download(url, target):
+    """30.11.2026: one runner could not reach Geofabrik at all (curl 7, connection refused, 13 countries lost in two
+    seconds). Refused connections are retried too, with longer pauses, before a package counts as failed."""
+    for attempt in range(6):
+        try:
+            run(['curl', '-fsSL', '--retry', '5', '--retry-delay', '20', '--retry-connrefused', '--retry-all-errors',
+                 '-A', USER_AGENT, '-o', str(target), url])
+            return
+        except subprocess.CalledProcessError:
+            if attempt == 5:
+                raise
+            time.sleep(60 * (attempt + 1))
+
+
 def build_one(row, tag):
     work = WORK / row['id']
     if work.exists():
@@ -281,15 +295,13 @@ def build_one(row, tag):
     work.mkdir(parents=True)
     started = time.time()
     if 'cut' in row:
-        run(['curl', '-fsSL', '--retry', '5', '--retry-delay', '20', '-A', USER_AGENT, '-o', str(work / 'whole.osm.pbf'),
-             row['source']])
+        download(row['source'], work / 'whole.osm.pbf')
         write(work / 'cut.geojson', {'type': 'Feature', 'properties': {}, 'geometry': row['cut']})
         run(['osmium', 'extract', '-p', str(work / 'cut.geojson'), '-s', 'smart', '--overwrite',
              '-o', str(work / 'data.osm.pbf'), str(work / 'whole.osm.pbf')])
         (work / 'whole.osm.pbf').unlink()
     else:
-        run(['curl', '-fsSL', '--retry', '5', '--retry-delay', '20', '-A', USER_AGENT, '-o', str(work / 'data.osm.pbf'),
-             row['source']])
+        download(row['source'], work / 'data.osm.pbf')
     (work / 'build.sh').write_text(BUILD_SCRIPT, encoding='utf-8')
     run(['docker', 'run', '--rm', '--user', f'{os.getuid()}:{os.getgid()}', '-e', 'HOME=/work',
          '-v', f'{work}:/work', '-w', '/work', VALHALLA_IMAGE, 'bash', '/work/build.sh', row['id']],
