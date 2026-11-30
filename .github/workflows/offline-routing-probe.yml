@@ -1,0 +1,104 @@
+# Probe for offline navigation (Tespit 1.1.25 plan, 30.11.2026): builds Valhalla routing tiles for one
+# Geofabrik extract in two variants and measures them. Nothing is published; the tiles are a workflow artifact.
+#   full: Valhalla's standard graph (all modes) with admin areas.
+#   auto: the same without pedestrian and bicycle edges, where Valhalla's config has the switches.
+# The Valhalla version matches the app library (valhalla-mobile 0.6.6 builds Valhalla 3.9.2).
+name: offline-routing-probe
+
+on:
+  workflow_dispatch:
+    inputs:
+      extract:
+        description: Geofabrik path without -latest.osm.pbf
+        default: europe/switzerland
+      id:
+        description: Package id
+        default: ch
+
+permissions:
+  contents: read
+
+env:
+  VALHALLA_IMAGE: ghcr.io/valhalla/valhalla:3.9.2
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - name: Free disk
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL
+          df -h /
+      - name: Fetch OSM extract
+        run: |
+          mkdir -p work && cd work
+          curl -fsSL -o data.osm.pbf "https://download.geofabrik.de/${{ inputs.extract }}-latest.osm.pbf"
+          ls -l data.osm.pbf | tee -a sizes.txt
+      - name: Valhalla options
+        run: |
+          docker pull "$VALHALLA_IMAGE"
+          docker run --rm "$VALHALLA_IMAGE" valhalla_build_config --help > work/build_config_help.txt 2>&1 || true
+          grep -i -E "include|admin|timezone|elevation|hierarch|shortcut" work/build_config_help.txt | head -60 || true
+          nproc; free -g
+      - name: Build both variants
+        run: |
+          set -o pipefail
+          (sudo apt-get update -qq && sudo apt-get install -y -qq time) >/dev/null 2>&1 || true
+          cd work
+          cat > build.sh <<'EOF'
+          set -eu
+          variant=$1
+          mkdir -p /data/$variant
+          valhalla_build_config --mjolnir-tile-dir /data/$variant/tiles --mjolnir-tile-extract /data/$variant/$ID.valhalla.tar \
+            --mjolnir-admin /data/$variant/admins.sqlite \
+            --mjolnir-concurrency "$(nproc)" > /data/$variant/valhalla.json
+          if [ "$variant" = auto ]; then
+            # Only the switches this Valhalla knows; the list of mjolnir keys goes to the log.
+            python3 - /data/$variant/valhalla.json <<'PY'
+          import json, sys
+          path = sys.argv[1]
+          config = json.load(open(path))
+          print("mjolnir keys:", sorted(config["mjolnir"]))
+          for key in ["include_pedestrian", "include_bicycle", "include_platforms", "include_construction"]:
+              if key in config["mjolnir"]:
+                  config["mjolnir"][key] = False
+                  print("set mjolnir.%s = false" % key)
+              else:
+                  print("no mjolnir.%s in this Valhalla" % key)
+          json.dump(config, open(path, "w"), indent=2)
+          PY
+          fi
+          start=$(date +%s)
+          valhalla_build_admins -c /data/$variant/valhalla.json /data/data.osm.pbf
+          valhalla_build_tiles -c /data/$variant/valhalla.json /data/data.osm.pbf
+          valhalla_build_extract -c /data/$variant/valhalla.json -v
+          end=$(date +%s)
+          echo "$variant build seconds: $((end - start))"
+          rm -rf /data/$variant/tiles
+          EOF
+          for variant in full auto; do
+            timer=""; [ -x /usr/bin/time ] && timer="/usr/bin/time -v"
+            $timer docker run --rm -e ID="${{ inputs.id }}" -v "$PWD":/data -w /data "$VALHALLA_IMAGE" \
+              bash /data/build.sh $variant 2> time-$variant.txt | tail -20 || { tail -40 time-$variant.txt; exit 1; }
+            grep -E "Elapsed|Maximum resident" time-$variant.txt || true
+            ls -l $variant/*.valhalla.tar $variant/admins.sqlite | tee -a sizes.txt
+          done
+          gzip -9 -k full/*.valhalla.tar auto/*.valhalla.tar
+          ls -l full/*.gz auto/*.gz | tee -a sizes.txt
+          rm -f full/*.gz auto/*.gz
+          cat sizes.txt
+      - name: Keep the tiles
+        uses: actions/upload-artifact@v4
+        with:
+          name: routing-probe-${{ inputs.id }}
+          path: |
+            work/sizes.txt
+            work/build_config_help.txt
+            work/full/valhalla.json
+            work/full/*.valhalla.tar
+            work/full/admins.sqlite
+            work/auto/valhalla.json
+            work/auto/*.valhalla.tar
+          retention-days: 14
+          compression-level: 0
