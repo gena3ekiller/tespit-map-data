@@ -1851,6 +1851,34 @@
    "tag": "routing-2026-11-30"
   },
   {
+   "id": "india",
+   "name": "India",
+   "countries": [
+    "IN"
+   ],
+   "maps": [
+    "in-an",
+    "in-central",
+    "in-east",
+    "in-la",
+    "in-north",
+    "in-northeast",
+    "in-south",
+    "in-west"
+   ],
+   "file": "india.valhalla.tar.gz",
+   "size": 1700277523,
+   "unpackedSize": 4433684480,
+   "sha256": "d74280bd8b399f935628cf2cfb9847bebb11504f4effb1bbac27ce7f983e4edf",
+   "bbox": [
+    67.6746,
+    5.8961,
+    97.4199,
+    35.7309
+   ],
+   "tag": "routing-2026-11-30"
+  },
+  {
    "id": "indonesia",
    "name": "Indonesia (with East Timor)",
    "countries": [
