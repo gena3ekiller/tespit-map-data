@@ -303,9 +303,28 @@ valhalla_build_extract -c /work/valhalla.json -v
 ''' % json.dumps(CAR_ONLY)
 
 
+SOURCE_MIRROR = 'routing-sources'
+
+
+def mirrored(url, target):
+    """An extract Geofabrik's file server would not hand to GitHub's runners (India and Hungary, three runs on
+    30.11.2026, every attempt refused) can lie in this repository's release `routing-sources`, under its Geofabrik
+    file name, put there from a machine Geofabrik serves. Used first when it is there."""
+    name = url.rsplit('/', 1)[-1]
+    try:
+        subprocess.run(['gh', 'release', 'download', SOURCE_MIRROR, '--pattern', name, '--output', str(target), '--clobber'],
+                       check=True, capture_output=True, timeout=3600)
+    except (OSError, subprocess.SubprocessError):
+        return False
+    print(f'{name}: from the release {SOURCE_MIRROR}', flush=True)
+    return target.exists() and target.stat().st_size > 0
+
+
 def download(url, target):
     """30.11.2026: one runner could not reach Geofabrik at all (curl 7, connection refused, 13 countries lost in two
     seconds). Refused connections are retried too, with longer pauses, before a package counts as failed."""
+    if mirrored(url, target):
+        return
     for attempt in range(6):
         try:
             run(['curl', '-fsSL', '--retry', '5', '--retry-delay', '20', '--retry-connrefused', '--retry-all-errors',
