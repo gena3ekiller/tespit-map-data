@@ -2,6 +2,7 @@
 # Geofabrik extract in two variants and measures them. Nothing is published; the tiles are a workflow artifact.
 #   full: Valhalla's standard graph (all modes) with admin areas.
 #   auto: the same without pedestrian and bicycle edges, where Valhalla's config has the switches.
+#   lean: auto without private driveways.
 # The Valhalla version matches the app library (valhalla-mobile 0.6.6 builds Valhalla 3.9.2).
 name: offline-routing-probe
 
@@ -53,14 +54,17 @@ jobs:
           valhalla_build_config --mjolnir-tile-dir /data/$variant/tiles --mjolnir-tile-extract /data/$variant/$ID.valhalla.tar \
             --mjolnir-admin /data/$variant/admins.sqlite \
             --mjolnir-concurrency "$(nproc)" > /data/$variant/valhalla.json
-          if [ "$variant" = auto ]; then
+          if [ "$variant" != full ]; then
             # Only the switches this Valhalla knows; the list of mjolnir keys goes to the log.
-            python3 - /data/$variant/valhalla.json <<'PY'
+            python3 - /data/$variant/valhalla.json $variant <<'PY'
           import json, sys
           path = sys.argv[1]
           config = json.load(open(path))
           print("mjolnir keys:", sorted(config["mjolnir"]))
-          for key in ["include_pedestrian", "include_bicycle", "include_platforms", "include_construction"]:
+          keys = ["include_pedestrian", "include_bicycle", "include_platforms", "include_construction"]
+          if sys.argv[2] == "lean":
+              keys.append("include_driveways")
+          for key in keys:
               if key in config["mjolnir"]:
                   config["mjolnir"][key] = False
                   print("set mjolnir.%s = false" % key)
@@ -77,16 +81,19 @@ jobs:
           echo "$variant build seconds: $((end - start))"
           rm -rf /data/$variant/tiles
           EOF
-          for variant in full auto; do
+          for variant in full auto lean; do
             timer=""; [ -x /usr/bin/time ] && timer="/usr/bin/time -v"
             $timer docker run --rm -e ID="${{ inputs.id }}" -v "$PWD":/data -w /data "$VALHALLA_IMAGE" \
               bash /data/build.sh $variant 2> time-$variant.txt | tail -20 || { tail -40 time-$variant.txt; exit 1; }
             grep -E "Elapsed|Maximum resident" time-$variant.txt || true
             ls -l $variant/*.valhalla.tar $variant/admins.sqlite | tee -a sizes.txt
           done
-          gzip -9 -k full/*.valhalla.tar auto/*.valhalla.tar
-          ls -l full/*.gz auto/*.gz | tee -a sizes.txt
-          rm -f full/*.gz auto/*.gz
+          # The container wrote as root.
+          sudo chown -R "$(id -u):$(id -g)" .
+          for variant in full auto lean; do
+            gzip -9 -c $variant/*.valhalla.tar | wc -c | xargs echo "$variant gzip -9 bytes:" | tee -a sizes.txt
+          done
+          rm -f full/*.valhalla.tar
           cat sizes.txt
       - name: Keep the tiles
         uses: actions/upload-artifact@v4
@@ -96,9 +103,9 @@ jobs:
             work/sizes.txt
             work/build_config_help.txt
             work/full/valhalla.json
-            work/full/*.valhalla.tar
-            work/full/admins.sqlite
             work/auto/valhalla.json
             work/auto/*.valhalla.tar
+            work/lean/valhalla.json
+            work/lean/*.valhalla.tar
           retention-days: 14
           compression-level: 0
