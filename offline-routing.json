@@ -29,6 +29,27 @@
    "tag": "routing-2026-11-30"
   },
   {
+   "id": "albania",
+   "name": "Albania",
+   "countries": [
+    "AL"
+   ],
+   "maps": [
+    "al"
+   ],
+   "file": "albania.valhalla.tar.gz",
+   "size": 25218974,
+   "unpackedSize": 58675200,
+   "sha256": "19473f1815a276311bb5498910211f07001dc327846dc81fd9f16a14ac1d4d7e",
+   "bbox": [
+    18.8965,
+    39.6274,
+    21.0629,
+    42.6631
+   ],
+   "tag": "routing-2026-11-30"
+  },
+  {
    "id": "algeria",
    "name": "Algeria",
    "countries": [
@@ -943,6 +964,27 @@
    "tag": "routing-2026-11-30"
   },
   {
+   "id": "congo-democratic-republic",
+   "name": "Congo (Democratic Republic/Kinshasa)",
+   "countries": [
+    "CD"
+   ],
+   "maps": [
+    "cd"
+   ],
+   "file": "congo-democratic-republic.valhalla.tar.gz",
+   "size": 94736078,
+   "unpackedSize": 227266560,
+   "sha256": "55377f85feac90829ffc4dc4cd228456dc17756f849281cc82876ed99aff51a0",
+   "bbox": [
+    11.8834,
+    -13.5006,
+    31.3357,
+    5.4014
+   ],
+   "tag": "routing-2026-11-30"
+  },
+  {
    "id": "cook-islands",
    "name": "Cook Islands",
    "countries": [
@@ -1220,6 +1262,27 @@
    "tag": "routing-2026-11-30"
   },
   {
+   "id": "eritrea",
+   "name": "Eritrea",
+   "countries": [
+    "ER"
+   ],
+   "maps": [
+    "er"
+   ],
+   "file": "eritrea.valhalla.tar.gz",
+   "size": 6880989,
+   "unpackedSize": 17100800,
+   "sha256": "363c6962e4f269b859cd99be8cc33871685f269ae4c48ccd252f9de3b68b649f",
+   "bbox": [
+    36.4207,
+    12.3438,
+    43.3323,
+    18.3296
+   ],
+   "tag": "routing-2026-11-30"
+  },
+  {
    "id": "estonia",
    "name": "Estonia",
    "countries": [
@@ -1283,6 +1346,27 @@
    "tag": "routing-2026-11-30"
   },
   {
+   "id": "faroe-islands",
+   "name": "Faroe Islands",
+   "countries": [
+    "FO"
+   ],
+   "maps": [
+    "fo"
+   ],
+   "file": "faroe-islands.valhalla.tar.gz",
+   "size": 2084724,
+   "unpackedSize": 5652480,
+   "sha256": "a6c2a8160806365283f9a567ce49eb3891f2e5e799dbeb7d6b0e023d0b45b60d",
+   "bbox": [
+    -8.6902,
+    60.8663,
+    -5.5151,
+    62.9052
+   ],
+   "tag": "routing-2026-11-30"
+  },
+  {
    "id": "fiji",
    "name": "Fiji",
    "countries": [
@@ -1300,6 +1384,29 @@
     -25.0813,
     180.0,
     -9.7833
+   ],
+   "tag": "routing-2026-11-30"
+  },
+  {
+   "id": "finland",
+   "name": "Finland",
+   "countries": [
+    "AX",
+    "FI"
+   ],
+   "maps": [
+    "ax",
+    "fi"
+   ],
+   "file": "finland.valhalla.tar.gz",
+   "size": 230160248,
+   "unpackedSize": 561530880,
+   "sha256": "77d4cb18a6bb24ae122d6c4bdcb7c056325c0bb103183c823513041e8a476d46",
+   "bbox": [
+    19.0243,
+    59.2878,
+    31.6159,
+    70.0996
    ],
    "tag": "routing-2026-11-30"
   },
@@ -1442,6 +1549,27 @@
     47.2654,
     15.0508,
     55.1478
+   ],
+   "tag": "routing-2026-11-30"
+  },
+  {
+   "id": "ghana",
+   "name": "Ghana",
+   "countries": [
+    "GH"
+   ],
+   "maps": [
+    "gh"
+   ],
+   "file": "ghana.valhalla.tar.gz",
+   "size": 55718418,
+   "unpackedSize": 141936640,
+   "sha256": "97743e185f69145f8be84f065c1c59980773a2186d6d9c3a11fc612d076df3ae",
+   "bbox": [
+    -3.8074,
+    3.7041,
+    1.394,
+    11.1777
    ],
    "tag": "routing-2026-11-30"
   },
@@ -1755,6 +1883,27 @@
    "tag": "routing-2026-11-30"
   },
   {
+   "id": "iran",
+   "name": "Iran",
+   "countries": [
+    "IR"
+   ],
+   "maps": [
+    "ir"
+   ],
+   "file": "iran.valhalla.tar.gz",
+   "size": 298942876,
+   "unpackedSize": 795166720,
+   "sha256": "f60cdf0046cd8e016337b4a0ef314ee8d50e11f874da9a385ae6964b5b8d1feb",
+   "bbox": [
+    44.023,
+    24.0395,
+    63.3541,
+    39.7904
+   ],
+   "tag": "routing-2026-11-30"
+  },
+  {
    "id": "iraq",
    "name": "Iraq",
    "countries": [
@@ -1902,6 +2051,27 @@
     4.1419,
     -2.4762,
     10.7503
+   ],
+   "tag": "routing-2026-11-30"
+  },
+  {
+   "id": "jamaica",
+   "name": "Jamaica",
+   "countries": [
+    "JM"
+   ],
+   "maps": [
+    "jm"
+   ],
+   "file": "jamaica.valhalla.tar.gz",
+   "size": 9729435,
+   "unpackedSize": 23889920,
+   "sha256": "b9ba2b3493d6c35f61cc7542453f2f79cd855e6ff9c8753fea4c497cc7f38707",
+   "bbox": [
+    -78.85,
+    16.35,
+    -75.51,
+    19.16
    ],
    "tag": "routing-2026-11-30"
   },
@@ -2294,6 +2464,27 @@
    "tag": "routing-2026-11-30"
   },
   {
+   "id": "malawi",
+   "name": "Malawi",
+   "countries": [
+    "MW"
+   ],
+   "maps": [
+    "mw"
+   ],
+   "file": "malawi.valhalla.tar.gz",
+   "size": 54867502,
+   "unpackedSize": 122726400,
+   "sha256": "75924caf8efe5b44692ac8c30613eb35f4bf6f86319d7f64ecb4bc029e422419",
+   "bbox": [
+    32.6644,
+    -17.1332,
+    35.9294,
+    -9.3627
+   ],
+   "tag": "routing-2026-11-30"
+  },
+  {
    "id": "malaysia-singapore-brunei",
    "name": "Malaysia, Singapore, and Brunei",
    "countries": [
@@ -2441,6 +2632,27 @@
     14.7158,
     -4.8161,
     27.3361
+   ],
+   "tag": "routing-2026-11-30"
+  },
+  {
+   "id": "mauritius",
+   "name": "Mauritius",
+   "countries": [
+    "MU"
+   ],
+   "maps": [
+    "mu"
+   ],
+   "file": "mauritius.valhalla.tar.gz",
+   "size": 5747723,
+   "unpackedSize": 15708160,
+   "sha256": "b33fe504e3322a4d7bf7d7d5261e4f76311fe6046899fbb76db5893386a39043",
+   "bbox": [
+    53.5473,
+    -22.2411,
+    64.6699,
+    -9.1836
    ],
    "tag": "routing-2026-11-30"
   },
@@ -2804,6 +3016,27 @@
    "tag": "routing-2026-11-30"
   },
   {
+   "id": "niger",
+   "name": "Niger",
+   "countries": [
+    "NE"
+   ],
+   "maps": [
+    "ne"
+   ],
+   "file": "niger.valhalla.tar.gz",
+   "size": 40014275,
+   "unpackedSize": 97802240,
+   "sha256": "de9313bacf195d7a3e260b1ecb4d003cce5e84fa54ddc19b19ae0c568686d34e",
+   "bbox": [
+    0.1197,
+    11.6868,
+    16.056,
+    23.5686
+   ],
+   "tag": "routing-2026-11-30"
+  },
+  {
    "id": "nigeria",
    "name": "Nigeria",
    "countries": [
@@ -3149,6 +3382,27 @@
     29.7,
     -6.1795,
     42.1639
+   ],
+   "tag": "routing-2026-11-30"
+  },
+  {
+   "id": "puerto-rico",
+   "name": "Puerto Rico",
+   "countries": [
+    "PR"
+   ],
+   "maps": [
+    "pr"
+   ],
+   "file": "puerto-rico.valhalla.tar.gz",
+   "size": 25115923,
+   "unpackedSize": 66621440,
+   "sha256": "75a75c4db2ef994f071841030476296ff7c2211c7a37148c0898df5940f9db1d",
+   "bbox": [
+    -68.3102,
+    17.5157,
+    -65.0926,
+    18.8127
    ],
    "tag": "routing-2026-11-30"
   },
@@ -4186,6 +4440,34 @@
    "tag": "routing-2026-11-30"
   },
   {
+   "id": "us-mountain",
+   "name": "US Mountain",
+   "countries": [
+    "US"
+   ],
+   "maps": [
+    "us-az",
+    "us-co",
+    "us-id",
+    "us-mt",
+    "us-nm",
+    "us-nv",
+    "us-ut",
+    "us-wy"
+   ],
+   "file": "us-mountain.valhalla.tar.gz",
+   "size": 626155450,
+   "unpackedSize": 1568993280,
+   "sha256": "632c7086d4264a0ade3f54ce864112a6f9a924dabec2722f82d95c009ce0feec",
+   "bbox": [
+    -120.0074,
+    31.3266,
+    -102.0355,
+    49.0082
+   ],
+   "tag": "routing-2026-11-30"
+  },
+  {
    "id": "us-northeast",
    "name": "US Northeast",
    "countries": [
@@ -4237,33 +4519,103 @@
    "tag": "routing-2026-11-30"
   },
   {
-   "id": "us-west",
-   "name": "US West",
+   "id": "us-south-central",
+   "name": "US South-Central",
    "countries": [
     "US"
    ],
    "maps": [
-    "us-az",
-    "us-ca",
-    "us-co",
-    "us-id",
-    "us-mt",
-    "us-nm",
-    "us-nv",
-    "us-or",
-    "us-ut",
-    "us-wa",
-    "us-wy"
+    "us-ar",
+    "us-la",
+    "us-ok",
+    "us-tx"
    ],
-   "file": "us-west.valhalla.tar.gz",
-   "size": 1349162918,
-   "unpackedSize": 3472424960,
-   "sha256": "4b7436ade23269e161909bccd0502b8d93e6d68645d18786685fbd22331f2060",
+   "file": "us-south-central.valhalla.tar.gz",
+   "size": 762478185,
+   "unpackedSize": 2078965760,
+   "sha256": "49f61746d2f25af23d6c8575244e3aa7f34e113596fa7907b1e3a3690bffd226",
    "bbox": [
-    -133.0637,
-    31.3266,
-    -102.0355,
-    49.456
+    -106.6494,
+    25.6955,
+    -88.6668,
+    37.0053
+   ],
+   "tag": "routing-2026-11-30"
+  },
+  {
+   "id": "us-south-east",
+   "name": "US South-East",
+   "countries": [
+    "US"
+   ],
+   "maps": [
+    "us-al",
+    "us-dc",
+    "us-de",
+    "us-fl",
+    "us-ga",
+    "us-ky",
+    "us-md",
+    "us-ms",
+    "us-nc",
+    "us-sc",
+    "us-tn",
+    "us-va",
+    "us-wv"
+   ],
+   "file": "us-south-east.valhalla.tar.gz",
+   "size": 1590130793,
+   "unpackedSize": 4217344000,
+   "sha256": "0a2cce2966e0f316b9ab6726a6fb59cfaec1def858dd1f3e849d9da105fbaf62",
+   "bbox": [
+    -91.6586,
+    24.2003,
+    -73.7396,
+    40.6464
+   ],
+   "tag": "routing-2026-11-30"
+  },
+  {
+   "id": "us-virgin-islands",
+   "name": "Virgin Islands",
+   "countries": [
+    "VI"
+   ],
+   "maps": [
+    "vi"
+   ],
+   "file": "us-virgin-islands.valhalla.tar.gz",
+   "size": 1572513,
+   "unpackedSize": 4055040,
+   "sha256": "eed98fcf764ffa236bd2e2c8cc70475ca6768d1979ab0cffb73fadc94a8f303d",
+   "bbox": [
+    -65.175,
+    17.2825,
+    -63.9555,
+    18.486
+   ],
+   "tag": "routing-2026-11-30"
+  },
+  {
+   "id": "us-west-coast",
+   "name": "US West Coast",
+   "countries": [
+    "US"
+   ],
+   "maps": [
+    "us-ca",
+    "us-or",
+    "us-wa"
+   ],
+   "file": "us-west-coast.valhalla.tar.gz",
+   "size": 724254406,
+   "unpackedSize": 1906001920,
+   "sha256": "d481cd22798549999f99a2ddce2bba50dc2f910ce9aa68e11c289d649aad249e",
+   "bbox": [
+    -126.7423,
+    32.4817,
+    -114.1291,
+    49.0071
    ],
    "tag": "routing-2026-11-30"
   },
