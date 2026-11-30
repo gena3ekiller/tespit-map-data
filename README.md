@@ -38,7 +38,8 @@ Fixed speed camera data for the Tespit app, built from OpenStreetMap.
 
 - **Packages:** Valhalla 3.9.2 routing tiles for cars (no footways, cycleways, platforms or construction), one
   package per country from its [Geofabrik](https://download.geofabrik.de/) extract, so routes across a country's
-  regions work. The USA comes in Geofabrik's five regions. Countries without an extract of their own use the one
+  regions work. The USA comes in seven parts: Geofabrik's Midwest, Northeast and Pacific, the South and the West each
+  split in two groups of states (merged with osmium), so no package passes 2 GB. Countries without an extract of their own use the one
   around them (Vatican and San Marino: Italy); the small Caribbean islands are cut out of the Central America
   extract into one package. Places without roads (Bouvet, South Georgia, Chagos, French Southern Territories) have
   none. Release `routing-<date>`, files `<id>.valhalla.tar.gz` (the apps unpack them to `<id>.valhalla.tar`).

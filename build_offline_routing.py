@@ -52,7 +52,18 @@ CONTAINERS = {'africa', 'asia', 'australia-oceania', 'central-america', 'europe'
 # A country above this (OSM data) is built from the parts below. Switzerland: 552 MB OSM, 388 MB tiles, 156 MB gzip.
 # Canada (6.5 GB, mostly imported buildings that a car graph leaves out) stays one package.
 PBF_LIMIT = 7_000_000_000
-SPLIT = {'us': ['us-midwest', 'us-northeast', 'us-pacific', 'us-south', 'us-west']}
+# A part is a Geofabrik extract or a group of them merged with osmium (30.11.2026: us-midwest came to 1.44 GB packed from
+# 2.5 GB OSM, so Geofabrik's us-south, 4.2 GB, would pass GitHub's 2 GB and is too much for a phone).
+SPLIT = {'us': [
+    'us-midwest', 'us-northeast', 'us-pacific',
+    ('us-south-east', 'US South-East', ['us/alabama', 'us/delaware', 'us/district-of-columbia', 'us/florida', 'us/georgia',
+                                         'us/kentucky', 'us/maryland', 'us/mississippi', 'us/north-carolina',
+                                         'us/south-carolina', 'us/tennessee', 'us/virginia', 'us/west-virginia']),
+    ('us-south-central', 'US South-Central', ['us/arkansas', 'us/louisiana', 'us/oklahoma', 'us/texas']),
+    ('us-west-coast', 'US West Coast', ['us/california', 'us/oregon', 'us/washington']),
+    ('us-mountain', 'US Mountain', ['us/arizona', 'us/colorado', 'us/idaho', 'us/montana', 'us/nevada', 'us/new-mexico',
+                                    'us/utah', 'us/wyoming']),
+]}
 # GitHub allows 2 GiB per release file.
 ASSET_LIMIT = 2_000_000_000
 BUCKETS = 20
@@ -132,6 +143,17 @@ def plan(tag, only):
     def smallest(candidates):
         return min(candidates, key=lambda e: e['area'], default=None)
 
+    # The groups of SPLIT as extracts of their own: the members' outlines together, their files merged at the build.
+    for parts in SPLIT.values():
+        for part in parts:
+            if isinstance(part, tuple):
+                group_id, name, members = part
+                geometry = union_all([extracts[m]['geometry'] for m in members])
+                extracts[group_id] = {'id': group_id, 'name': name, 'parent': None, 'iso': [], 'country': False,
+                                      'pbf': [extracts[m]['pbf'] for m in members], 'geometry': geometry, 'area': geometry.area}
+    ids = list(extracts)
+    tree = STRtree([extracts[i]['geometry'] for i in ids])
+
     chosen = {}  # map id -> extract id (before SPLIT)
     leftovers = []
     notes = []
@@ -167,7 +189,7 @@ def plan(tag, only):
     for map_id, extract_id in chosen.items():
         target = extract_id
         if extract_id in SPLIT:
-            parts = [extracts[p] for p in SPLIT[extract_id]]
+            parts = [extracts[p[0] if isinstance(p, tuple) else p] for p in SPLIT[extract_id]]
             target = max(parts, key=lambda e: overlap(areas[map_id], e))['id']
         package = packages.setdefault(target, {'countries': set(), 'maps': []})
         package['maps'].append(map_id)
@@ -198,17 +220,24 @@ def plan(tag, only):
         for r in members:
             chosen[r['id']] = package_id
 
+    taken = {r['id'] for r in rows}
     for extract_id, package in sorted(packages.items()):
         extract = extracts[extract_id]
         w, s, e, n = extract['geometry'].bounds
+        # Geofabrik names its US states „us/texas“; a package id is a plain word for file names and the apps.
+        package_id = extract_id.rsplit('/', 1)[-1]
+        if package_id in taken:
+            package_id = extract_id.replace('/', '-')
+        taken.add(package_id)
         rows.append({
-            'id': extract_id, 'name': extract['name'], 'source': extract['pbf'],
+            'id': package_id, 'name': extract['name'], 'source': extract['pbf'],
             'countries': sorted(package['countries']), 'maps': sorted(package['maps']),
             'bbox': [round(w, 4), round(s, 4), round(e, 4), round(n, 4)],
         })
     rows.sort(key=lambda r: r['id'])
     with concurrent.futures.ThreadPoolExecutor(8) as pool:
-        for row, size in zip(rows, pool.map(lambda r: content_length(r['source']), rows)):
+        sizes = pool.map(lambda r: sum(content_length(u) for u in (r['source'] if isinstance(r['source'], list) else [r['source']])), rows)
+        for row, size in zip(rows, sizes):
             row['osmBytes'] = size
     too_big = [f'{r["id"]} {r["osmBytes"] / 1e9:.1f} GB' for r in rows if r['osmBytes'] > PBF_LIMIT and 'cut' not in r]
     if too_big:
@@ -300,6 +329,14 @@ def build_one(row, tag):
         run(['osmium', 'extract', '-p', str(work / 'cut.geojson'), '-s', 'smart', '--overwrite',
              '-o', str(work / 'data.osm.pbf'), str(work / 'whole.osm.pbf')])
         (work / 'whole.osm.pbf').unlink()
+    elif isinstance(row['source'], list):
+        parts = []
+        for n, url in enumerate(row['source']):
+            parts.append(work / f'part{n}.osm.pbf')
+            download(url, parts[-1])
+        run(['osmium', 'merge', '--overwrite', '-o', str(work / 'data.osm.pbf')] + [str(p) for p in parts])
+        for part in parts:
+            part.unlink()
     else:
         download(row['source'], work / 'data.osm.pbf')
     (work / 'build.sh').write_text(BUILD_SCRIPT, encoding='utf-8')
