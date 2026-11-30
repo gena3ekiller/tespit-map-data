@@ -34,6 +34,22 @@ Fixed speed camera data for the Tespit app, built from OpenStreetMap.
 - **Style:** `offline_style/` (colours after the OpenStreetMap standard map, CC0; Noto Sans glyphs, OFL).
 - **License:** ODbL 1.0, © OpenStreetMap contributors. The apps show the attribution on the map.
 
+## Offline navigation (1.1.24)
+
+- **Packages:** Valhalla 3.9.2 routing tiles for cars (no footways, cycleways, platforms or construction), one
+  package per country from its [Geofabrik](https://download.geofabrik.de/) extract, so routes across a country's
+  regions work. The USA comes in Geofabrik's five regions. Countries without an extract of their own use the one
+  around them (Vatican and San Marino: Italy); the small Caribbean islands are cut out of the Central America
+  extract into one package. Places without roads (Bouvet, South Georgia, Chagos, French Southern Territories) have
+  none. Release `routing-<date>`, files `<id>.valhalla.tar.gz` (the apps unpack them to `<id>.valhalla.tar`).
+- **`offline-routing.json`:** id, name, countries, the map package ids it serves (`maps`), file, packed and unpacked
+  size, SHA-256 of the packed file, bounding box, release tag. No URLs. A separate list, because the apps read
+  `offline-maps.json` as schema 1 with exactly one `.pmtiles` per region.
+- **`offline_routing/valhalla-runtime.json`:** the Valhalla config the apps bundle (paths empty, they set
+  `mjolnir.tile_extract`).
+- **Built by** `.github/workflows/offline-routing.yml` (started by hand, about 84 GB of OSM data, 20 parallel jobs)
+  with `build_offline_routing.py`. Nothing is built on a Mac.
+
 Code: MIT. Data: ODbL 1.0.
 
 ### Reproducing the package outlines

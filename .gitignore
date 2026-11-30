@@ -12,3 +12,5 @@ dist/
 .DS_Store
 logs/
 .weekly.lock
+# Offline navigation builds (GitHub Actions).
+work-routing/
