@@ -1,12 +1,13 @@
 name: Adventskalender
 # Door N of the Tespit Advent calendar (1–24 December 2026) opens at a secret random time between 08:00 and
-# 20:00 Europe/Berlin (07:00–19:00 UTC in December). Runs every 10 minutes in that window; advent_publish.py
-# decides whether today's door is due and commits it.
+# 20:00 Europe/Berlin. Runs every 10 minutes, all day, 1–24 December (UTC); advent_publish.py decides whether
+# today's door is due, removes earlier days' doors after midnight in Berlin (the runs from 23:00 UTC, also on
+# 24 December for door 24) and commits.
+# 01.12.2026: GitHub never started the earlier two schedules (no scheduled run at all; door 1 was published by
+# hand at 19:34). One plain schedule, re-registered by this change.
 on:
   schedule:
-    - cron: "*/10 6-19 1-24 12 *"
-    # Just after midnight in Berlin (23:01 UTC): the previous day's door is removed (also on 25 December for door 24).
-    - cron: "1 23 1-24 12 *"
+    - cron: "*/10 * 1-24 12 *"
   workflow_dispatch:
     inputs:
       check:
