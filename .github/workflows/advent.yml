@@ -1,10 +1,14 @@
 name: Adventskalender
 # Door N of the Tespit Advent calendar (1–24 December 2026) opens at a secret random time between 08:00 and
-# 20:00 Europe/Berlin. Runs every 10 minutes, all day, 1–24 December (UTC); advent_publish.py decides whether
-# today's door is due, removes earlier days' doors after midnight in Berlin (the runs from 23:00 UTC, also on
-# 24 December for door 24) and commits.
-# 01.12.2026: GitHub never started the earlier two schedules (no scheduled run at all; door 1 was published by
-# hand at 19:34). One plain schedule, re-registered by this change.
+# 20:00 Europe/Berlin. advent_publish.py decides whether today's door is due (it never prints the time), publishes
+# it and removes earlier days' doors after midnight in Berlin.
+#
+# 01.12.2026: GitHub never started a schedule in this repository (no scheduled run at all, also not after
+# re-registering; other repositories of the account run theirs). Door 1 was published by hand at 19:34.
+# So the calendar no longer depends on the scheduler: each run checks every 4 minutes for about 5½ hours and then
+# starts the next run itself (workflow_dispatch with the GITHUB_TOKEN does start a new run). The chain ends after
+# 24 December. The schedule stays as a second way in, should GitHub start firing it; any run keeps the chain going,
+# and the concurrency group keeps it to one run at a time. Cancelling a run by hand ends the chain.
 on:
   schedule:
     - cron: "*/10 * 1-24 12 *"
@@ -14,32 +18,71 @@ on:
         description: "Only check the secrets (prints fingerprints, publishes nothing)"
         type: boolean
         default: false
+      minutes:
+        description: "How long this run keeps checking before it hands over (minutes; 330 normally, 1 to test the hand-over)"
+        type: number
+        default: 330
 permissions:
   contents: write
+  actions: write
 concurrency:
   group: advent
   cancel-in-progress: false
 jobs:
   publish:
     runs-on: ubuntu-latest
+    timeout-minutes: 355
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - run: pip install cryptography==44.0.0
-      - name: Publish today's door if due
+      - name: Check the secrets only
+        if: ${{ inputs.check }}
         env:
           ADVENT_KEY: ${{ secrets.ADVENT_KEY }}
           ADVENT_SEED: ${{ secrets.ADVENT_SEED }}
           ADVENT_CODES: ${{ secrets.ADVENT_CODES }}
-        run: python3 advent_publish.py ${{ inputs.check && '--check' || '' }}
-      - name: Commit
+        run: python3 advent_publish.py --check
+      - name: Publish today's door when due (every 4 minutes)
+        if: ${{ !inputs.check }}
+        env:
+          ADVENT_KEY: ${{ secrets.ADVENT_KEY }}
+          ADVENT_SEED: ${{ secrets.ADVENT_SEED }}
+          ADVENT_CODES: ${{ secrets.ADVENT_CODES }}
+          MINUTES: ${{ inputs.minutes || 330 }}
         run: |
-          if [ -n "$(git status --porcelain advent)" ]; then
-            git config user.name "tespit-advent"
-            git config user.email "tespit-advent@users.noreply.github.com"
-            git add advent
-            git commit -m "Adventskalender: Stand $(TZ=Europe/Berlin date +%Y-%m-%dT%H:%M)"
-            git push
-          fi
+          git config user.name "tespit-advent"
+          git config user.email "tespit-advent@users.noreply.github.com"
+          end=$(( $(date +%s) + MINUTES * 60 ))
+          while :; do
+            git pull --rebase -q origin main || echo "::warning::pull failed"
+            python3 advent_publish.py || echo "::warning::advent_publish.py failed"
+            if [ -n "$(git status --porcelain advent)" ]; then
+              git add advent
+              git commit -q -m "Adventskalender: Stand $(TZ=Europe/Berlin date +%Y-%m-%dT%H:%M)"
+              for attempt in 1 2 3 4 5; do
+                git push -q origin HEAD:main && break
+                sleep 10
+                git pull --rebase -q origin main || true
+              done
+            fi
+            day=$(TZ=Europe/Berlin date +%m%d)
+            if [ "$day" -lt 1201 ] || [ "$day" -gt 1224 ]; then break; fi
+            if [ "$(date +%s)" -ge "$end" ]; then break; fi
+            sleep 240
+          done
+      - name: Hand over to the next run
+        if: ${{ !cancelled() && !inputs.check }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          day=$(TZ=Europe/Berlin date +%m%d)
+          if [ "$day" -lt 1201 ] || [ "$day" -gt 1224 ]; then echo "calendar over, no next run"; exit 0; fi
+          for attempt in 1 2 3; do
+            gh workflow run advent.yml --ref main -R "$GITHUB_REPOSITORY" && exit 0
+            sleep 20
+          done
+          echo "::error::could not start the next run"
+          exit 1
