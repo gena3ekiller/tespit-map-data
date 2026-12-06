@@ -1,0 +1,15 @@
+{
+ "schema": 1,
+ "year": 2026,
+ "day": 6,
+ "prize": "weeks2",
+ "openedAt": "2026-12-06T14:19:00+01:00",
+ "ios": {
+  "nonce": "uDFgmqcOUitjfUF+",
+  "box": "Bdw4urwB5s6nY6ezPkXZ7jzDsDYl/eOpnHNCxIEu8WDTqQ=="
+ },
+ "android": {
+  "nonce": "FKAMOjXB3H0jq1tl",
+  "box": "+KL0d0jH7LclzDDUq/PJcC4lGeLssCuWla4lqm4MuqjbyJDA5baG"
+ }
+}
