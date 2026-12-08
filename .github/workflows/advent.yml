@@ -9,6 +9,10 @@ name: Adventskalender
 # starts the next run itself (workflow_dispatch with the GITHUB_TOKEN does start a new run). The chain ends after
 # 24 December. The schedule stays as a second way in, should GitHub start firing it; any run keeps the chain going,
 # and the concurrency group keeps it to one run at a time. Cancelling a run by hand ends the chain.
+#
+# 08.12.2026 (app 1.1.25): about 15 minutes after a door opened, advent_push.py sends the door message through Firebase
+# Cloud Messaging to one topic per app language (secret FCM_SERVICE_ACCOUNT; without it nothing is sent). A test
+# message to the debug builds' topic: advent-push-test.yml.
 on:
   schedule:
     - cron: "*/10 * 1-24 12 *"
@@ -51,6 +55,8 @@ jobs:
           ADVENT_KEY: ${{ secrets.ADVENT_KEY }}
           ADVENT_SEED: ${{ secrets.ADVENT_SEED }}
           ADVENT_CODES: ${{ secrets.ADVENT_CODES }}
+          # 1.1.25: the door message about 15 minutes after the door opened (advent_push.py); none without this secret.
+          FCM_SERVICE_ACCOUNT: ${{ secrets.FCM_SERVICE_ACCOUNT }}
           MINUTES: ${{ inputs.minutes || 330 }}
         run: |
           git config user.name "tespit-advent"
@@ -59,6 +65,7 @@ jobs:
           while :; do
             git pull --rebase -q origin main || echo "::warning::pull failed"
             python3 advent_publish.py || echo "::warning::advent_publish.py failed"
+            python3 advent_push.py || echo "::warning::advent_push.py failed"
             if [ -n "$(git status --porcelain advent)" ]; then
               git add advent
               git commit -q -m "Adventskalender: Stand $(TZ=Europe/Berlin date +%Y-%m-%dT%H:%M)"

@@ -1,0 +1,28 @@
+name: Adventskalender Testmitteilung
+# Sends one door message to the test topic `advent-test-<language>` (app 1.1.25). Only debug builds listen to it
+# (TESPIT_PREVIEW_ADVENT_PUSH_TEST=1). Its own workflow, outside the calendar's concurrency group, so it never waits
+# behind the running chain. Needs the secret FCM_SERVICE_ACCOUNT.
+on:
+  workflow_dispatch:
+    inputs:
+      language:
+        description: "App language of the test message (iOS code: de, en, tr, zh-Hans …)"
+        type: string
+        default: de
+permissions:
+  contents: read
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install cryptography==44.0.0
+      - name: Send the test message
+        env:
+          FCM_SERVICE_ACCOUNT: ${{ secrets.FCM_SERVICE_ACCOUNT }}
+          LANGUAGE: ${{ inputs.language }}
+        run: python3 advent_push.py --test "$LANGUAGE"

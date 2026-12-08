@@ -1,0 +1,213 @@
+{
+ "_comment": "1.1.25 Advent door message: title and text per app language (iOS lproj codes), {n} = the door. From the app's string catalog (advent.push.title_format / advent.push.body).",
+ "texts": {
+  "ar": {
+   "title": "الباب {n} مفتوح!",
+   "body": "رمز Premium لمن يستبدله أولًا. كن سريعًا، لكن افتحه من فضلك عند التوقف فقط."
+  },
+  "be": {
+   "title": "Акенца {n} адкрыта!",
+   "body": "Код Premium дастаецца таму, хто актывуе яго першым. Спяшайцеся, але адкрывайце яго, калі ласка, толькі на прыпынку."
+  },
+  "bg": {
+   "title": "Прозорче {n} е отворено!",
+   "body": "Кодът за Premium е за този, който го използва пръв. Бързайте, но го отваряйте, моля, само при спрял автомобил."
+  },
+  "bs": {
+   "title": "Vratanca {n} su otvorena!",
+   "body": "Premium kod pripada onome ko ga prvi iskoristi. Budite brzi, ali ga otvorite samo u mirovanju."
+  },
+  "ca": {
+   "title": "La finestreta {n} està oberta!",
+   "body": "El codi Premium és per a qui el bescanviï primer. Afanya't, però obre'l només amb el cotxe aturat."
+  },
+  "cs": {
+   "title": "Dvířka {n} jsou otevřená!",
+   "body": "Kód Premium získá ten, kdo ho uplatní první. Buď rychlý, ale otevři ho prosím jen ve stoje."
+  },
+  "da": {
+   "title": "Låge {n} er åben!",
+   "body": "Premium-koden tilhører den, der indløser den først. Vær hurtig, men åbn den kun under parkering."
+  },
+  "de": {
+   "title": "Türchen {n} ist offen!",
+   "body": "Der Premium-Code gehört dem, der ihn zuerst einlöst. Sei schnell, aber öffne ihn bitte nur im Stand."
+  },
+  "el": {
+   "title": "Το παραθυράκι {n} είναι ανοιχτό!",
+   "body": "Ο κωδικός Premium ανήκει σε όποιον τον εξαργυρώσει πρώτος. Βιάσου, αλλά άνοιξέ τον μόνο όταν έχεις σταματήσει."
+  },
+  "en": {
+   "title": "Door {n} is open!",
+   "body": "The Premium code goes to whoever redeems it first. Be quick, but please open it only when parked."
+  },
+  "es": {
+   "title": "¡La casilla {n} está abierta!",
+   "body": "El código Premium es para quien lo canjee primero. Sé rápido, pero ábrelo solo con el coche parado."
+  },
+  "es-419": {
+   "title": "¡La casilla {n} está abierta!",
+   "body": "El código Premium es para quien lo canjee primero. Sé rápido, pero ábrelo solo con el auto parado."
+  },
+  "et": {
+   "title": "Luuk {n} on lahti!",
+   "body": "Premium-kood kuulub sellele, kes selle esimesena lunastab. Ole kiire, aga ava see palun ainult seisva autoga."
+  },
+  "fi": {
+   "title": "Luukku {n} on auki!",
+   "body": "Premium-koodi kuuluu sille, joka lunastaa sen ensimmäisenä. Ole nopea, mutta avaa se vain pysähtyneenä."
+  },
+  "fil": {
+   "title": "Bukas na ang pinto {n}!",
+   "body": "Mapupunta ang Premium code sa unang mag-redeem nito. Bilisan mo, pero buksan lang ito kapag nakahinto."
+  },
+  "fr": {
+   "title": "La case {n} est ouverte !",
+   "body": "Le code Premium revient à la première personne qui l’utilise. Sois rapide, mais ouvre-le uniquement à l’arrêt."
+  },
+  "he": {
+   "title": "חלונית {n} פתוחה!",
+   "body": "קוד ה-Premium שייך למי שמממש אותו ראשון. כדאי למהר, אבל לפתוח אותו רק בעמידה."
+  },
+  "hi": {
+   "title": "दरवाज़ा {n} खुल गया है!",
+   "body": "Premium कोड उसी का होगा जो उसे सबसे पहले रिडीम करेगा। जल्दी करें, लेकिन उसे सिर्फ़ गाड़ी रुकी होने पर ही खोलें।"
+  },
+  "hr": {
+   "title": "Vratašca {n} su otvorena!",
+   "body": "Premium kod pripada onome tko ga prvi iskoristi. Budi brz, ali ga otvori samo u mirovanju."
+  },
+  "hu": {
+   "title": "A(z) {n}. ajtócska nyitva van!",
+   "body": "A Premium kód azé, aki először váltja be. Légy gyors, de kérlek, csak álló autónál nyisd ki."
+  },
+  "id": {
+   "title": "Pintu {n} sudah terbuka!",
+   "body": "Kode Premium menjadi milik yang pertama menukarkannya. Cepatlah, tetapi buka hanya saat berhenti."
+  },
+  "is": {
+   "title": "Gluggi {n} er opinn!",
+   "body": "Premium-kóðinn tilheyrir þeim sem leysir hann út fyrst. Vertu fljótur, en opnaðu hann aðeins í kyrrstöðu."
+  },
+  "it": {
+   "title": "La finestrella {n} è aperta!",
+   "body": "Il codice Premium spetta a chi lo riscatta per primo. Sii veloce, ma aprilo solo da fermo."
+  },
+  "ja": {
+   "title": "扉{n}が開きました！",
+   "body": "Premiumコードは最初に利用した人のものです。急いで、ただし開くのは停車中だけにしてくださいね。"
+  },
+  "ka": {
+   "title": "კარი {n} ღიაა!",
+   "body": "Premium კოდი ეკუთვნის იმას, ვინც მას პირველი გამოიყენებს. იჩქარეთ, მაგრამ გახსენით მხოლოდ გაჩერებისას."
+  },
+  "ko": {
+   "title": "{n}번 문이 열렸어요!",
+   "body": "Premium 코드는 가장 먼저 사용하는 사람의 것이에요. 서두르되, 반드시 정차 중에만 열어 주세요."
+  },
+  "lb": {
+   "title": "Dierchen {n} ass op!",
+   "body": "De Premium-Code gehéiert deem, deen en als éischte aléist. Sief séier, mee maach en w.e.g. nëmmen am Stand op."
+  },
+  "lt": {
+   "title": "Langelis {n} atidarytas!",
+   "body": "Premium kodas atitenka tam, kas jį panaudos pirmas. Paskubėkite, bet atidarykite jį tik stovėdami."
+  },
+  "lv": {
+   "title": "Lodziņš {n} ir atvērts!",
+   "body": "Premium kods pieder tam, kurš to izmantos pirmais. Esiet ātri, bet atveriet to tikai tad, kad automobilis stāv."
+  },
+  "mk": {
+   "title": "Вратчето {n} е отворено!",
+   "body": "Premium-кодот му припаѓа на оној што прв ќе го искористи. Брзајте, но отворете го само во мирување."
+  },
+  "mr": {
+   "title": "दरवाजा {n} उघडा आहे!",
+   "body": "Premium कोड जो आधी रिडीम करेल त्याचा असतो. लवकर करा, पण तो फक्त थांबलेले असतानाच उघडा."
+  },
+  "ms": {
+   "title": "Pintu {n} sudah dibuka!",
+   "body": "Kod Premium milik sesiapa yang menebusnya dahulu. Cepatlah, tetapi buka hanya semasa berhenti."
+  },
+  "nb": {
+   "title": "Luke {n} er åpen!",
+   "body": "Premium-koden tilhører den som løser den inn først. Vær rask, men åpne den bare når bilen står stille."
+  },
+  "nl": {
+   "title": "Luikje {n} is open!",
+   "body": "De Premium-code is voor wie hem als eerste inwisselt. Wees snel, maar open hem alsjeblieft alleen als je stilstaat."
+  },
+  "pl": {
+   "title": "Okienko {n} jest otwarte!",
+   "body": "Kod Premium trafia do tego, kto zrealizuje go pierwszy. Bądź szybki, ale otwieraj go tylko na postoju."
+  },
+  "pt-BR": {
+   "title": "A janela {n} está aberta!",
+   "body": "O código Premium é de quem resgatar primeiro. Seja rápido, mas abra só com o carro parado."
+  },
+  "pt-PT": {
+   "title": "A janela {n} está aberta!",
+   "body": "O código Premium é de quem o resgatar primeiro. Despacha-te, mas abre-o apenas com o carro parado."
+  },
+  "ro": {
+   "title": "Căsuța {n} este deschisă!",
+   "body": "Codul Premium aparține celui care îl valorifică primul. Fii rapid, dar deschide-l doar în staționare."
+  },
+  "ru": {
+   "title": "Окошко {n} открыто!",
+   "body": "Премиум-код достанется тому, кто активирует его первым. Поторопитесь, но открывайте его только на стоянке."
+  },
+  "sk": {
+   "title": "Dvierka {n} sú otvorené!",
+   "body": "Kód Premium patrí tomu, kto ho uplatní ako prvý. Buďte rýchli, ale otvorte ho, len keď stojíte."
+  },
+  "sl": {
+   "title": "Okence {n} je odprto!",
+   "body": "Kodo Premium dobi tisti, ki ga unovči prvi. Bodite hitri, a ga odprite le, ko mirujete."
+  },
+  "sq": {
+   "title": "Derëza {n} është e hapur!",
+   "body": "Kodi Premium i takon atij që e shlyen i pari. Jini të shpejtë, por hapeni vetëm kur makina është e ndalur."
+  },
+  "sr": {
+   "title": "Вратанца {n} су отворена!",
+   "body": "Premium код припада ономе ко га први искористи. Будите брзи, али га отворите само у мировању."
+  },
+  "sv": {
+   "title": "Lucka {n} är öppen!",
+   "body": "Premiumkoden går till den som löser in den först. Var snabb, men öppna den bara när bilen står stilla."
+  },
+  "ta": {
+   "title": "கதவு {n} திறந்துவிட்டது!",
+   "body": "Premium குறியீடு அதை முதலில் ரிடீம் செய்பவருக்கே. வேகமாக இரு, ஆனால் நிறுத்தியிருக்கும்போது மட்டுமே திற."
+  },
+  "th": {
+   "title": "ช่องที่ {n} เปิดแล้ว!",
+   "body": "โค้ด Premium เป็นของคนที่แลกก่อน รีบหน่อย แต่โปรดเปิดตอนจอดรถเท่านั้น"
+  },
+  "tr": {
+   "title": "{n}. kapı açık!",
+   "body": "Premium kodu, onu ilk kullanana ait. Hızlı ol ama lütfen sadece araç dururken aç."
+  },
+  "uk": {
+   "title": "Віконце {n} відкрите!",
+   "body": "Premium-код дістається тому, хто активує його першим. Поспішайте, але відкривайте його лише на стоянці."
+  },
+  "vi": {
+   "title": "Ô cửa {n} đã mở!",
+   "body": "Mã Premium thuộc về người đổi trước tiên. Hãy nhanh lên, nhưng chỉ mở khi đã dừng xe."
+  },
+  "zh-HK": {
+   "title": "第 {n} 扇門已開啟！",
+   "body": "Premium 兌換碼歸最先兌換嘅人所有。動作要快，但請只喺停車時開啟。"
+  },
+  "zh-Hans": {
+   "title": "第 {n} 扇门已开启！",
+   "body": "Premium 兑换码归最先兑换的人所有。动作要快，但请只在停车时打开。"
+  },
+  "zh-Hant": {
+   "title": "第 {n} 扇門已開啟！",
+   "body": "Premium 兌換碼歸最先兌換的人所有。動作要快，但請只在停車時開啟。"
+  }
+ }
+}
