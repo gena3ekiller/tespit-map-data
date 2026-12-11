@@ -2,5 +2,6 @@
  "attempts": 0,
  "day": 11,
  "firstSeen": "2026-12-11T10:39:29+01:00",
- "sent": []
+ "sent": [],
+ "skipped": "late"
 }
