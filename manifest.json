@@ -4,12 +4,12 @@
  "disabledCountries": [],
  "minAppVersion": "1.1.16",
  "pack": {
-  "tag": "data-2026-11-28",
+  "tag": "data-2026-12-28",
   "file": "speedtraps.json.gz",
-  "size": 2063949,
-  "sha256": "1e4b6071434740f6fc4c74d4272219cb9329b57a0d8647300665fd4586ae034b",
-  "unpackedSize": 6970419,
-  "unpackedSha256": "0d89dc2ce6ecad4ef409c78655f513f76b444ac0ea9491d8508b9a79d10110ef",
-  "dataDate": "2026-11-28"
+  "size": 2073801,
+  "sha256": "75fd52230643afc4b894264bdd8b36bdf283c6b6307ebd77dee0fa3a4466f213",
+  "unpackedSize": 6998941,
+  "unpackedSha256": "d3ea48c80e43a779694312e6015ea33bd96bddc6c3f0fd944d3631f1bc076c66",
+  "dataDate": "2026-12-28"
  }
 }
