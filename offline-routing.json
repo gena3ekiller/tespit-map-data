@@ -2,7 +2,7 @@
  "schema": 1,
  "enabled": true,
  "minAppVersion": "1.1.24",
- "dataDate": "2026-11-30",
+ "dataDate": "2026-12-31",
  "engine": "valhalla 3.9.2",
  "costing": "auto",
  "attribution": "© OpenStreetMap contributors (ODbL), extracts by Geofabrik, routing by Valhalla",
@@ -17,16 +17,16 @@
     "af"
    ],
    "file": "afghanistan.valhalla.tar.gz",
-   "size": 56333335,
-   "unpackedSize": 130723840,
-   "sha256": "4ce50a59394265f20c3cc05cbe64cbb3e21b737e12aa46c7bbaab20cc3801cce",
+   "size": 56345736,
+   "unpackedSize": 130785280,
+   "sha256": "6521266fb5b4ab9ae677455594fff93e5ac39f00eb6867e81114cd939a8a4f39",
    "bbox": [
     60.4876,
     29.3686,
     74.9002,
     38.5067
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "albania",
@@ -38,16 +38,16 @@
     "al"
    ],
    "file": "albania.valhalla.tar.gz",
-   "size": 25218974,
-   "unpackedSize": 58675200,
-   "sha256": "19473f1815a276311bb5498910211f07001dc327846dc81fd9f16a14ac1d4d7e",
+   "size": 25306983,
+   "unpackedSize": 58910720,
+   "sha256": "ecdadb3757b3dd8a0a0d1c2e1c41736956bb475bb42fde6028f2c7681afd6540",
    "bbox": [
     18.8965,
     39.6274,
     21.0629,
     42.6631
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "algeria",
@@ -59,16 +59,16 @@
     "dz"
    ],
    "file": "algeria.valhalla.tar.gz",
-   "size": 124690035,
-   "unpackedSize": 327710720,
-   "sha256": "6824f4f7483cf63dd27a889e24d8094ccad8125ee1695ac83a5517186985bf52",
+   "size": 125391695,
+   "unpackedSize": 329656320,
+   "sha256": "320e18f1b1882de685258fcb91182800a331cfd94e4e6a0280c4e6af695e1cd7",
    "bbox": [
     -8.7049,
     18.9287,
     12.036,
     37.7728
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "american-oceania",
@@ -86,16 +86,16 @@
     "um"
    ],
    "file": "american-oceania.valhalla.tar.gz",
-   "size": 3015034,
+   "size": 3015156,
    "unpackedSize": 8345600,
-   "sha256": "a8e1fa00fe18a33f023d9f4284f46c6af103104252eb0df71997195a2b8c2832",
+   "sha256": "9abdd851b7b5f129c94c95541ca9850f762bd217ebd7c674873a9a4e2d6381e1",
    "bbox": [
     -179.9209,
     -17.644,
     169.8706,
     22.0246
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "andorra",
@@ -107,16 +107,16 @@
     "ad"
    ],
    "file": "andorra.valhalla.tar.gz",
-   "size": 687464,
+   "size": 687580,
    "unpackedSize": 1607680,
-   "sha256": "3a419b8cb6bf997b0e7e5850f0ad07ea9b611dc8e58d81164022b48cb92063e1",
+   "sha256": "b3ffb88ddd73657651258bbeeb0d79ff65d8909462a4e614eaca3b4e7756e77b",
    "bbox": [
     1.4124,
     42.4276,
     1.7875,
     42.6572
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "angola",
@@ -128,16 +128,16 @@
     "ao"
    ],
    "file": "angola.valhalla.tar.gz",
-   "size": 48604151,
-   "unpackedSize": 122716160,
-   "sha256": "5cc4374a756ed658a351e08c21723560f9bfb6308f19ce4f8cb9e5b3c11740bd",
+   "size": 48725913,
+   "unpackedSize": 123054080,
+   "sha256": "0cea129522e5fccfe7ff8f4aae645dab7055d2c763dcee8399af47c429773b0d",
    "bbox": [
     10.5385,
     -18.0651,
     24.103,
     -4.3279
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "antarctica",
@@ -149,16 +149,16 @@
     "aq"
    ],
    "file": "antarctica.valhalla.tar.gz",
-   "size": 175394,
-   "unpackedSize": 1658880,
-   "sha256": "8206958741cd019732cb1646b7463dc72742facf6d912917d7bafc7afce5bba6",
+   "size": 177276,
+   "unpackedSize": 1669120,
+   "sha256": "78a3878a99eb627d90c5540d9753606a799bb8e4182a12009e3c222d48a40dea",
    "bbox": [
     -180.0,
     -90.0,
     180.0,
     -60.0
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "argentina",
@@ -170,16 +170,16 @@
     "ar"
    ],
    "file": "argentina.valhalla.tar.gz",
-   "size": 252515375,
-   "unpackedSize": 679239680,
-   "sha256": "0ced9a559ed9fb55a3cde7519fd53f80623224459f252f91327bbcef15c97cb0",
+   "size": 254040562,
+   "unpackedSize": 682526720,
+   "sha256": "4d1c1829a810157c7626d9ce57ee21ca86994fb440abd2dcf32714f8a7ec6a9f",
    "bbox": [
     -73.6145,
     -55.683,
     -53.6353,
     -21.7258
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "armenia",
@@ -191,16 +191,16 @@
     "am"
    ],
    "file": "armenia.valhalla.tar.gz",
-   "size": 22753242,
-   "unpackedSize": 56064000,
-   "sha256": "cb4d4ee3a31b1d18b24ae75161ba9b09eeb2a34c1ace522dd449e08186e8404b",
+   "size": 22807206,
+   "unpackedSize": 56197120,
+   "sha256": "c4b0ea70aee697ceacc7eed0232312d8b7123d700c15e409152c54ea0b6f95bc",
    "bbox": [
     43.4382,
     38.8374,
     46.6426,
     41.3103
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "australia",
@@ -226,16 +226,16 @@
     "nf"
    ],
    "file": "australia.valhalla.tar.gz",
-   "size": 356125776,
-   "unpackedSize": 897382400,
-   "sha256": "cc092cd11533df73369012159232fc013a34b8c8e951a29644effc618217490b",
+   "size": 357404130,
+   "unpackedSize": 900761600,
+   "sha256": "42f810b20de268fb97eb9ec4421fd452df60f61cb661e14e4498945d04b3efcc",
    "bbox": [
     68.1334,
     -57.0711,
     169.0016,
     -8.8096
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "austria",
@@ -247,16 +247,16 @@
     "at"
    ],
    "file": "austria.valhalla.tar.gz",
-   "size": 245424394,
-   "unpackedSize": 611379200,
-   "sha256": "b117585303b91b94641beab0da74fabc5ee5ab10a4170260d996bb76f29fa4a5",
+   "size": 245831184,
+   "unpackedSize": 612423680,
+   "sha256": "11591d1dfc74e5a20370fe857a765fa9b21af80cfa32970610950ac6a2e19097",
    "bbox": [
     9.5268,
     46.3698,
     17.1641,
     49.024
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "azerbaijan",
@@ -268,16 +268,16 @@
     "az"
    ],
    "file": "azerbaijan.valhalla.tar.gz",
-   "size": 52719601,
-   "unpackedSize": 138045440,
-   "sha256": "386cfcac6da0eafb7ad48b6d1c5af4d7293a19f64d73795469d5f7c2f78ea28b",
+   "size": 53039434,
+   "unpackedSize": 138833920,
+   "sha256": "95dab822249dca18af39c7f5dafdab9e726d127ba074e48ae0ef33ae40c7a0b8",
    "bbox": [
     44.7501,
     38.3854,
     51.3556,
     42.1878
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "bahamas",
@@ -289,16 +289,16 @@
     "bs"
    ],
    "file": "bahamas.valhalla.tar.gz",
-   "size": 4988082,
-   "unpackedSize": 13486080,
-   "sha256": "2c9c8d19b9f73a14d8ea33fea7872fe3da3fef54ff270347c252157ec3815b49",
+   "size": 5004527,
+   "unpackedSize": 13537280,
+   "sha256": "ffc0ee60eb96f436323ecf185a1c653ffa5ae1f65cf750f640c3ba3d575b5a7a",
    "bbox": [
     -81.5186,
     20.2725,
     -71.8667,
     27.975
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "bangladesh",
@@ -310,16 +310,16 @@
     "bd"
    ],
    "file": "bangladesh.valhalla.tar.gz",
-   "size": 84942985,
-   "unpackedSize": 206776320,
-   "sha256": "e34ecdffb4bd3c3f436b0618291b75cf7c7f71c3ead03c16f48f94769d6e8916",
+   "size": 85076906,
+   "unpackedSize": 207134720,
+   "sha256": "9910bc835b6a11292a41cf8ba5c074477c7d0184df5a89dfabb1dd54705142e9",
    "bbox": [
     87.9976,
     18.584,
     92.6971,
     26.6468
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "belarus",
@@ -331,16 +331,16 @@
     "by"
    ],
    "file": "belarus.valhalla.tar.gz",
-   "size": 106364242,
-   "unpackedSize": 273326080,
-   "sha256": "9feb09b53db5c2dea418cfb580776c545a1f6555b8860ca95f965fdf57624f80",
+   "size": 106527888,
+   "unpackedSize": 273725440,
+   "sha256": "7151a99f0aea851c98d3e57b289983d0a6057a3736299ff3dea33b32feb7de29",
    "bbox": [
     23.1748,
     51.2344,
     32.7695,
     56.1739
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "belgium",
@@ -352,16 +352,16 @@
     "be"
    ],
    "file": "belgium.valhalla.tar.gz",
-   "size": 148437471,
-   "unpackedSize": 376975360,
-   "sha256": "979fc4b95c0f7855be825a300606ba9d3827e4f55aa961f6bce5e4d788ee0a20",
+   "size": 148769942,
+   "unpackedSize": 377815040,
+   "sha256": "b4c2feca5dcdd040d2bd247de314c7d33d0fe763a83596ea5e9e827c169acfee",
    "bbox": [
     2.3407,
     49.4949,
     6.4103,
     51.5984
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "belize",
@@ -373,16 +373,16 @@
     "bz"
    ],
    "file": "belize.valhalla.tar.gz",
-   "size": 5429022,
-   "unpackedSize": 14100480,
-   "sha256": "5d1163a85505a2053ad17260ee4710a6b676b3fc7500cdb7e80b2db2096e08a5",
+   "size": 5442514,
+   "unpackedSize": 14141440,
+   "sha256": "d72981e790e0b507e5bb040a2427c9cf3d26bf916dead4bdb142f0d91bc7e3f2",
    "bbox": [
     -89.2289,
     15.8831,
     -86.8598,
     18.4984
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "benin",
@@ -394,16 +394,16 @@
     "bj"
    ],
    "file": "benin.valhalla.tar.gz",
-   "size": 20344855,
-   "unpackedSize": 50380800,
-   "sha256": "62b8257e66e5f6ac7c7c060d930943802f8c11e1032d324f90d425ff25b14428",
+   "size": 20384568,
+   "unpackedSize": 50483200,
+   "sha256": "36510e1d206df2a5bc76f6927ab6e0afc17149bb8ae087a3ad5a61dee9f7ad44",
    "bbox": [
     0.7615,
     5.9848,
     3.8617,
     12.4366
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "bermuda",
@@ -415,16 +415,16 @@
     "bm"
    ],
    "file": "bermuda.valhalla.tar.gz",
-   "size": 780141,
+   "size": 780532,
    "unpackedSize": 2068480,
-   "sha256": "ac9cb61311feb3bde54add8b852d3c28e955ac1ec21772c0830bf8f385e5846b",
+   "sha256": "115e74ce8879a8ddc4fba1f69ec7e8adb4804fa11600332e17b00aad1c90bbc6",
    "bbox": [
     -65.2005,
     32.0216,
     -64.3941,
     32.6232
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "bhutan",
@@ -436,16 +436,16 @@
     "bt"
    ],
    "file": "bhutan.valhalla.tar.gz",
-   "size": 4948376,
+   "size": 4950346,
    "unpackedSize": 9246720,
-   "sha256": "8c5ba5daa96e826ce8d8b2cc6fd2b70ef9bc3e482c0c1c9530836dfaf491f644",
+   "sha256": "acfa25129e7231fbf89cf5fc5a55ed9b9585f84ae147c7b98f25ac78d4bb218e",
    "bbox": [
     88.7392,
     26.6948,
     92.1316,
     28.2537
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "bolivia",
@@ -457,16 +457,16 @@
     "bo"
    ],
    "file": "bolivia.valhalla.tar.gz",
-   "size": 108842230,
-   "unpackedSize": 251361280,
-   "sha256": "73b4b5cdc707fe06f94d8698ad5a83b0cb2512d6e6c681c3a3d700e774a85050",
+   "size": 108979485,
+   "unpackedSize": 251627520,
+   "sha256": "0d463877d078d4476ea9c9ec794813fa1105561fd72d5bec1e87dd92fc474cb5",
    "bbox": [
     -69.6568,
     -22.9255,
     -57.4348,
     -9.6387
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "bosnia-herzegovina",
@@ -478,16 +478,16 @@
     "ba"
    ],
    "file": "bosnia-herzegovina.valhalla.tar.gz",
-   "size": 44200277,
-   "unpackedSize": 101017600,
-   "sha256": "376f3b449c120b11c8538da1e80abcfbe2ac2db531f385d9352913a4d973cc50",
+   "size": 44328545,
+   "unpackedSize": 101304320,
+   "sha256": "4c13fa1f771418ce0041f0fd371b93906a4c4d5dda5b09fda96b4689a40ded0e",
    "bbox": [
     15.7156,
     42.5524,
     19.6264,
     45.278
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "botswana",
@@ -499,16 +499,16 @@
     "bw"
    ],
    "file": "botswana.valhalla.tar.gz",
-   "size": 34844367,
-   "unpackedSize": 83701760,
-   "sha256": "ac10a83cad63a0915cfdee8c5ceba32aa61965826328122c61d191574755af1a",
+   "size": 34876524,
+   "unpackedSize": 83793920,
+   "sha256": "93e137433e89dfa987fbd3032f9555d67407b78ea8e6c5799e5ff669f704b778",
    "bbox": [
     19.9874,
     -26.9154,
     29.3855,
     -17.774
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "brazil",
@@ -546,16 +546,16 @@
     "br-to"
    ],
    "file": "brazil.valhalla.tar.gz",
-   "size": 1227641799,
-   "unpackedSize": 3070781440,
-   "sha256": "4d434b8dee859eb7d62951c8cf82d122070fd92c7b7c7a48abf81513dc7e87a7",
+   "size": 1229910834,
+   "unpackedSize": 3076341760,
+   "sha256": "a6b4291bd6386e23763436298d8cf1c574ea90d436f199e68ee5f985948730d7",
    "bbox": [
     -74.0231,
     -35.4655,
     -27.6725,
     5.5229
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "bulgaria",
@@ -567,16 +567,16 @@
     "bg"
    ],
    "file": "bulgaria.valhalla.tar.gz",
-   "size": 81167060,
-   "unpackedSize": 202373120,
-   "sha256": "b2754befde8585255998b0370133c5adf16c9806fe7b85e486aa0c075732f35c",
+   "size": 81677357,
+   "unpackedSize": 203612160,
+   "sha256": "68b96061af6a2b1c5b28becb5b192760d6c67dff366ef39295b82cf8c08ae848",
    "bbox": [
     22.3487,
     41.2268,
     29.1882,
     44.2178
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "burkina-faso",
@@ -588,16 +588,16 @@
     "bf"
    ],
    "file": "burkina-faso.valhalla.tar.gz",
-   "size": 44229100,
-   "unpackedSize": 107407360,
-   "sha256": "2d120b6f7bd55016f9ed611b5532d75cdb7845826a7034f3527df4ee55727835",
+   "size": 44399319,
+   "unpackedSize": 107878400,
+   "sha256": "676eb247479c289d8e420b05d83b79e3a6e3aa25cde9f24cff2878b7838827c4",
    "bbox": [
     -5.5274,
     9.3841,
     2.4125,
     15.0927
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "burundi",
@@ -609,16 +609,16 @@
     "bi"
    ],
    "file": "burundi.valhalla.tar.gz",
-   "size": 11176426,
-   "unpackedSize": 23531520,
-   "sha256": "e762ac9acdd971df1c52f264f57b5b92fffc366e2d466e280e386b1766e6c001",
+   "size": 11177817,
+   "unpackedSize": 23541760,
+   "sha256": "5d3abde4285a9486f21a7bcbda505ebdd0b96a936e968b1de595a4d42c57b13c",
    "bbox": [
     29.0002,
     -4.4813,
     30.8512,
     -2.3079
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "cambodia",
@@ -630,16 +630,16 @@
     "kh"
    ],
    "file": "cambodia.valhalla.tar.gz",
-   "size": 37406316,
-   "unpackedSize": 97976320,
-   "sha256": "51af0659bae1d7592eb8085e01d751417762201a379928db995062edd946b463",
+   "size": 37674351,
+   "unpackedSize": 98713600,
+   "sha256": "a48a3d2c6cae0284d9a15691dcaa7d05525f7f32b0756000377cf16415e880d6",
    "bbox": [
     101.8522,
     8.8581,
     107.6397,
     14.7188
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "cameroon",
@@ -651,16 +651,16 @@
     "cm"
    ],
    "file": "cameroon.valhalla.tar.gz",
-   "size": 47246472,
-   "unpackedSize": 111841280,
-   "sha256": "df484c95dc6accc782f71f80abb7793e4b656b627687664d83742fea1dc02950",
+   "size": 47296515,
+   "unpackedSize": 111953920,
+   "sha256": "8b16e4aed0b0631cc84128da3e840963be457a038225eca11edda5d39c5c27e7",
    "bbox": [
     8.33,
     1.6457,
     16.2031,
     13.0928
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "canada",
@@ -697,16 +697,16 @@
     "pm"
    ],
    "file": "canada.valhalla.tar.gz",
-   "size": 482587013,
-   "unpackedSize": 1237094400,
-   "sha256": "20c6be3397fa0fe8f5598d550ab11e803db0487697acb6920b2a7af55fc601c4",
+   "size": 484691856,
+   "unpackedSize": 1242910720,
+   "sha256": "b3c60f407b503f5bc1b715f0dd3bf4528add1718c3873f4d2b8e51bd48c7cb59",
    "bbox": [
     -141.7761,
     41.6601,
     -44.1768,
     85.0403
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "canary-islands",
@@ -718,16 +718,16 @@
     "es-canary-is"
    ],
    "file": "canary-islands.valhalla.tar.gz",
-   "size": 20171931,
-   "unpackedSize": 49756160,
-   "sha256": "1921feb8d7d58d4e65c533926910025a7e2f7e8f48a480af2592fb5dcd9a547f",
+   "size": 20269641,
+   "unpackedSize": 50032640,
+   "sha256": "0fa39caec802e1ab2eb6c727cd5c9e2d8b046eeaf4a1253fea3d5e6fcde35e50",
    "bbox": [
     -18.9235,
     26.3612,
     -12.4787,
     30.2565
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "cape-verde",
@@ -739,16 +739,16 @@
     "cv"
    ],
    "file": "cape-verde.valhalla.tar.gz",
-   "size": 3410393,
+   "size": 3411365,
    "unpackedSize": 8570880,
-   "sha256": "b077a9d99fc4aa26a4b7d3a08fe6a9fff3eabf5218982026fa77b2a34f8eacce",
+   "sha256": "6284246e96343028b5cd983de476ac44a2e0fbb993062867c77cb651dbe609ad",
    "bbox": [
     -26.3238,
     14.0048,
     -21.391,
     18.005
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "caribbean-islands",
@@ -794,16 +794,16 @@
     "vg"
    ],
    "file": "caribbean-islands.valhalla.tar.gz",
-   "size": 21919021,
-   "unpackedSize": 57047040,
-   "sha256": "964de1ec1c7e3114c973c1633ae8a7f6858b460f8cb77ec3141c7bbd379a7f68",
+   "size": 21934083,
+   "unpackedSize": 57098240,
+   "sha256": "6380de4451ab400477a53ff21d0c4282f1d5447a903ad91e75d6116c722dba0d",
    "bbox": [
     -81.4574,
     10.0065,
     -59.3873,
     22.009
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "central-african-republic",
@@ -815,16 +815,16 @@
     "cf"
    ],
    "file": "central-african-republic.valhalla.tar.gz",
-   "size": 12513068,
+   "size": 12518393,
    "unpackedSize": 27371520,
-   "sha256": "d70ee991c606c16ac0a28798118008eaeece889eb3afefe1d4ebeb05bb5d3f8f",
+   "sha256": "51fa902d8a42136eeebf6fdac5e76df9eb3f4b18ada95b487f228098af7d6acd",
    "bbox": [
     14.4091,
     2.2087,
     27.4758,
     11.0326
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "chad",
@@ -836,16 +836,16 @@
     "td"
    ],
    "file": "chad.valhalla.tar.gz",
-   "size": 24574959,
-   "unpackedSize": 59238400,
-   "sha256": "fe9003e74bd985754485a139628ab5e912d119bc97a842e59a06af7893272c88",
+   "size": 24602966,
+   "unpackedSize": 59310080,
+   "sha256": "2f27645851f2c9a699165a81f89aad006e727dcab108179f8a173601fa247d03",
    "bbox": [
     13.4013,
     7.4285,
     24.0253,
     23.5379
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "chile",
@@ -857,16 +857,16 @@
     "cl"
    ],
    "file": "chile.valhalla.tar.gz",
-   "size": 147585320,
-   "unpackedSize": 352839680,
-   "sha256": "e90b69a29399e1dfb0d48af2e94e8a678bebc3b812cff6d4011f2022aa56a325",
+   "size": 147794877,
+   "unpackedSize": 353351680,
+   "sha256": "3789612dfd229b528f82dbaf554db3cac0456fe4b73293a4c95e7ef4d38e2edd",
    "bbox": [
     -113.2233,
     -58.4519,
     -65.5141,
     -17.4574
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "china",
@@ -889,16 +889,16 @@
     "mo"
    ],
    "file": "china.valhalla.tar.gz",
-   "size": 1361005356,
-   "unpackedSize": 3353139200,
-   "sha256": "0c4dbf0a84b4bfc5e89d8fef233860c823fccb90a94e807d2a9bf83caf98a2f9",
+   "size": 1371504470,
+   "unpackedSize": 3378749440,
+   "sha256": "8e5bb3dbd1711d3b685caca7d9b4681059d1f96661648a7209200b3c0e6ff3e3",
    "bbox": [
     73.4179,
     14.2744,
     134.8036,
     53.6556
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "colombia",
@@ -910,16 +910,16 @@
     "co"
    ],
    "file": "colombia.valhalla.tar.gz",
-   "size": 158450888,
-   "unpackedSize": 395950080,
-   "sha256": "7318e8d5f2903eb467965bf243bad2cad2adb1f2a71e97205a880f0b3f503ccf",
+   "size": 159264666,
+   "unpackedSize": 397793280,
+   "sha256": "908034ee604f90d290e7b7d0d2e9ce9c4e11fe79412a4a9b6c0b9b65728a4f19",
    "bbox": [
     -83.231,
     -4.2573,
     -66.8147,
     16.4192
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "comores",
@@ -931,16 +931,16 @@
     "km"
    ],
    "file": "comores.valhalla.tar.gz",
-   "size": 891481,
+   "size": 893526,
    "unpackedSize": 2160640,
-   "sha256": "6e55f822c173495795bee79246c145bab5bcd4372fe7ba8cc134b638a98ec780",
+   "sha256": "4bcbe0783417c8eab9605253109e7e32e31cb1e5be1fa7bf3155131ba72c5d97",
    "bbox": [
     42.7498,
     -12.969,
     45.5966,
     -10.7418
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "congo-brazzaville",
@@ -952,16 +952,16 @@
     "cg"
    ],
    "file": "congo-brazzaville.valhalla.tar.gz",
-   "size": 9970893,
-   "unpackedSize": 26787840,
-   "sha256": "d6a495e8cdf24d4114434efec6751024d62c871b5412c76c379a7146642c5cc2",
+   "size": 9997587,
+   "unpackedSize": 26859520,
+   "sha256": "2f0c4aeb20ce9444d14ac97fa4df9d26340d8fbbe581b771a124fb11608ef9da",
    "bbox": [
     10.9442,
     -5.1959,
     18.6678,
     3.7409
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "congo-democratic-republic",
@@ -973,16 +973,16 @@
     "cd"
    ],
    "file": "congo-democratic-republic.valhalla.tar.gz",
-   "size": 94736078,
-   "unpackedSize": 227266560,
-   "sha256": "55377f85feac90829ffc4dc4cd228456dc17756f849281cc82876ed99aff51a0",
+   "size": 94921275,
+   "unpackedSize": 227737600,
+   "sha256": "1e57debd9477d30c19fab92e0bcebfc39d7a33f33355b71f3280c68cdeab4aa4",
    "bbox": [
     11.8834,
     -13.5006,
     31.3357,
     5.4014
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "cook-islands",
@@ -994,16 +994,16 @@
     "ck"
    ],
    "file": "cook-islands.valhalla.tar.gz",
-   "size": 254937,
+   "size": 254900,
    "unpackedSize": 645120,
-   "sha256": "df0492fc65d31511b61a8c665bfc2289af5cd33b8b4f08f28249c45e3539781e",
+   "sha256": "31b648b863ac41592b856ea812d5c5f6347eef1d1024e1bdf3b6b500ebee578f",
    "bbox": [
     -168.4661,
     -25.2887,
     -154.8056,
     -5.8005
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "costa-rica",
@@ -1015,16 +1015,16 @@
     "cr"
    ],
    "file": "costa-rica.valhalla.tar.gz",
-   "size": 22278480,
-   "unpackedSize": 55941120,
-   "sha256": "8698644d84400335446ddbfb2e9c0f94c37f3895c702ed39e18ded557c57be7d",
+   "size": 22302425,
+   "unpackedSize": 56002560,
+   "sha256": "5e4cae19c7de3b6196df6e4d81e5356371af9c43f9e7fd21907368ebb82dac46",
    "bbox": [
     -87.8247,
     4.9377,
     -82.3495,
     11.2237
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "croatia",
@@ -1036,16 +1036,16 @@
     "hr"
    ],
    "file": "croatia.valhalla.tar.gz",
-   "size": 64474019,
-   "unpackedSize": 156006400,
-   "sha256": "1ec47300a01780cb96de7da7c659975fe4178c8ad8d1860a6eb63a72cc3c18a2",
+   "size": 64760516,
+   "unpackedSize": 156682240,
+   "sha256": "b4018f0b32de0236140cca06b2591cfeb426c1d7069a3bc415e694a625a72b95",
    "bbox": [
     13.0892,
     42.1648,
     19.46,
     46.5576
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "cuba",
@@ -1057,16 +1057,16 @@
     "cu"
    ],
    "file": "cuba.valhalla.tar.gz",
-   "size": 35445816,
-   "unpackedSize": 92487680,
-   "sha256": "6e45cf00da5158a0aa0c543ef290764b6d51cd7a17622bccb18777917e00cfd2",
+   "size": 35477889,
+   "unpackedSize": 92600320,
+   "sha256": "a8212655d57a502f5e80ffb5b21f3d94059df709414e8ce65b365fbff92b762d",
    "bbox": [
     -85.4242,
     19.2533,
     -73.7083,
     23.6043
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "cyprus",
@@ -1082,16 +1082,16 @@
     "cyn"
    ],
    "file": "cyprus.valhalla.tar.gz",
-   "size": 23082840,
-   "unpackedSize": 57784320,
-   "sha256": "0a03ebed272085351f985e0d9664516b41f97fd2017d3b0bc08621b3840ea01f",
+   "size": 23136644,
+   "unpackedSize": 57907200,
+   "sha256": "d8f9ce36dcef0c4ae19cdc1f656ee2c7f84503113f28670421c7bd92203b12e3",
    "bbox": [
     31.9524,
     34.2337,
     34.9615,
     36.0032
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "czech-republic",
@@ -1103,16 +1103,16 @@
     "cz"
    ],
    "file": "czech-republic.valhalla.tar.gz",
-   "size": 167802623,
-   "unpackedSize": 417792000,
-   "sha256": "95b212ded80dab61e47c932a73cd3d8d9ed925a48d5c801f8677e76b959032c7",
+   "size": 168575189,
+   "unpackedSize": 419829760,
+   "sha256": "d576274560ae5d77b8d92696b08bb01995da8a259712a4f4758e3f85a8e5927a",
    "bbox": [
     12.0848,
     48.5429,
     18.8632,
     51.0643
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "denmark",
@@ -1124,16 +1124,16 @@
     "dk"
    ],
    "file": "denmark.valhalla.tar.gz",
-   "size": 128986180,
-   "unpackedSize": 355153920,
-   "sha256": "0a5e39b07489bdb819055fcbea8e76fe4f8d9e070899d7fe9425d4b51c0e6fa5",
+   "size": 129348415,
+   "unpackedSize": 356147200,
+   "sha256": "7a115893ef01c98a9cde9863a6c27f091ce5b1d9875063e98718bc67ce02d5f0",
    "bbox": [
     7.7011,
     54.4406,
     15.6545,
     58.0624
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "djibouti",
@@ -1145,16 +1145,16 @@
     "dj"
    ],
    "file": "djibouti.valhalla.tar.gz",
-   "size": 1833435,
+   "size": 1836251,
    "unpackedSize": 4792320,
-   "sha256": "63ec9694014119b8083217166e28e4f91525587ddd71ec7382a444b177b406ba",
+   "sha256": "271675bd6f4010bb299a234e9661187018ed66bbfb550d795cd38675a59c713a",
    "bbox": [
     41.7618,
     10.8882,
     43.8457,
     12.8262
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "east-timor",
@@ -1166,16 +1166,16 @@
     "tl"
    ],
    "file": "east-timor.valhalla.tar.gz",
-   "size": 3369541,
-   "unpackedSize": 7249920,
-   "sha256": "ef1cfb2de7161550994b5e45578ed119e7a8288e25dd7d35185606013115af6e",
+   "size": 3371630,
+   "unpackedSize": 7208960,
+   "sha256": "c1397a74bdabf59b5a81f42f3e21b3d5441b98fa0d596726455509910f1cda1f",
    "bbox": [
     123.7912,
     -9.6901,
     127.5911,
     -8.0579
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "ecuador",
@@ -1187,16 +1187,16 @@
     "ec"
    ],
    "file": "ecuador.valhalla.tar.gz",
-   "size": 77901220,
-   "unpackedSize": 194785280,
-   "sha256": "d27fde64624366abc4e58e5e3bc0d74b7d2514a9bd46f894e7410df2a55cfdb6",
+   "size": 77953152,
+   "unpackedSize": 194887680,
+   "sha256": "a30df0f07b708e261659025229a43ad2bc11e60c1ded2d22a3578ae72b714d95",
    "bbox": [
     -93.5649,
     -5.0242,
     -75.1615,
     2.8435
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "egypt",
@@ -1208,16 +1208,16 @@
     "eg"
    ],
    "file": "egypt.valhalla.tar.gz",
-   "size": 210537927,
-   "unpackedSize": 602368000,
-   "sha256": "d11114e5a2a2fc8b02b4a0a696801b9177e8c8f100e9bd1bf0230c1c4a5a632b",
+   "size": 210711096,
+   "unpackedSize": 602808320,
+   "sha256": "b8e67ce8f2ebc6da9520ebeec775e178c19796edb49a2f025ffecbd84372ab94",
    "bbox": [
     24.6263,
     21.9838,
     37.1626,
     32.5252
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "el-salvador",
@@ -1229,16 +1229,16 @@
     "sv"
    ],
    "file": "el-salvador.valhalla.tar.gz",
-   "size": 17150077,
-   "unpackedSize": 43888640,
-   "sha256": "01999cc1ec7c2c5dac27aad27192b674ec162f1c10e73649f4c050ac0b3d6ef6",
+   "size": 17191358,
+   "unpackedSize": 43970560,
+   "sha256": "c542cab6fbe2b8db16da63a23429567c6781be73c2d685886c38c8570887b860",
    "bbox": [
     -90.5009,
     12.036,
     -87.5844,
     14.4576
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "equatorial-guinea",
@@ -1250,16 +1250,16 @@
     "gq"
    ],
    "file": "equatorial-guinea.valhalla.tar.gz",
-   "size": 2169266,
+   "size": 2170420,
    "unpackedSize": 5314560,
-   "sha256": "785f7e5cffba2c0bc846a50e02c3685bac3e88306f262c2f7686a834549e83ba",
+   "sha256": "fdda54dc42548c6b21c76ded97fc863ca287b7e5ddcf68e81f9cc9265bd89a8d",
    "bbox": [
     5.1656,
     -1.7927,
     11.4234,
     4.1471
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "eritrea",
@@ -1271,16 +1271,16 @@
     "er"
    ],
    "file": "eritrea.valhalla.tar.gz",
-   "size": 6880989,
-   "unpackedSize": 17100800,
-   "sha256": "363c6962e4f269b859cd99be8cc33871685f269ae4c48ccd252f9de3b68b649f",
+   "size": 6903873,
+   "unpackedSize": 17131520,
+   "sha256": "e9af6fee34b98eb69eecdd006ebc97b15497eb0505cd820383dacba68f4e3ab0",
    "bbox": [
     36.4207,
     12.3438,
     43.3323,
     18.3296
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "estonia",
@@ -1292,16 +1292,16 @@
     "ee"
    ],
    "file": "estonia.valhalla.tar.gz",
-   "size": 36284954,
-   "unpackedSize": 91719680,
-   "sha256": "5ca041e07a979d44b0097e0bdc3ff2527310e46a19046a13ca2388abda126544",
+   "size": 36474317,
+   "unpackedSize": 92200960,
+   "sha256": "325fa9ae18ca58a873659bcd6ee9509421eae1013a3f2e5b7d6c3b9760e8df46",
    "bbox": [
     20.8517,
     57.4976,
     28.2143,
     59.9971
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "ethiopia",
@@ -1313,16 +1313,16 @@
     "et"
    ],
    "file": "ethiopia.valhalla.tar.gz",
-   "size": 76425629,
-   "unpackedSize": 188579840,
-   "sha256": "167cb9906aebba535f5277784fe84ed30880ab81534ccbff519e4be55585c8b9",
+   "size": 76623627,
+   "unpackedSize": 189030400,
+   "sha256": "44324bd68e083dd86c9af1b9a9fc20832226090178c9bdd1131aaf594b097451",
    "bbox": [
     32.9672,
     3.3892,
     48.0055,
     14.9163
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "falklands",
@@ -1334,16 +1334,16 @@
     "fk"
    ],
    "file": "falklands.valhalla.tar.gz",
-   "size": 874155,
+   "size": 874368,
    "unpackedSize": 1904640,
-   "sha256": "2a12433b566204e4fbbfd6e7a2590b0d5c9ff4e9a766d2313bfb92e2859619fc",
+   "sha256": "1b119729be27a246fafc768187b3caf32865ed5dd42e74f3c1165c8d581eee91",
    "bbox": [
     -62.2014,
     -53.406,
     -56.4445,
     -50.6741
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "faroe-islands",
@@ -1355,16 +1355,16 @@
     "fo"
    ],
    "file": "faroe-islands.valhalla.tar.gz",
-   "size": 2084724,
-   "unpackedSize": 5652480,
-   "sha256": "a6c2a8160806365283f9a567ce49eb3891f2e5e799dbeb7d6b0e023d0b45b60d",
+   "size": 2123368,
+   "unpackedSize": 5765120,
+   "sha256": "0e89a544d80d8a6447bf153cb7a7e19333cb01038e865effc843cc5fe368b3c0",
    "bbox": [
     -8.6902,
     60.8663,
     -5.5151,
     62.9052
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "fiji",
@@ -1376,16 +1376,16 @@
     "fj"
    ],
    "file": "fiji.valhalla.tar.gz",
-   "size": 5495186,
-   "unpackedSize": 12113920,
-   "sha256": "81f34ba1dcca18cdd3462685900fd21f630d3bed29318114aef0759983cf8293",
+   "size": 5505413,
+   "unpackedSize": 12124160,
+   "sha256": "e4fc442035608ba0257914db87c0a8b4df56c427f092cd4e8c8b4c4dfd68cd84",
    "bbox": [
     -180.0,
     -25.0813,
     180.0,
     -9.7833
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "finland",
@@ -1399,16 +1399,16 @@
     "fi"
    ],
    "file": "finland.valhalla.tar.gz",
-   "size": 230160248,
-   "unpackedSize": 561530880,
-   "sha256": "77d4cb18a6bb24ae122d6c4bdcb7c056325c0bb103183c823513041e8a476d46",
+   "size": 231337724,
+   "unpackedSize": 564490240,
+   "sha256": "a949fcffaed86263ee528b537356446c525dc7689732757c021941ada072be80",
    "bbox": [
     19.0243,
     59.2878,
     31.6159,
     70.0996
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "france",
@@ -1432,16 +1432,16 @@
     "fra-provence-alpes-cote-d-azur"
    ],
    "file": "france.valhalla.tar.gz",
-   "size": 1448203243,
-   "unpackedSize": 3612682240,
-   "sha256": "0161333d9e520cabcf1747cef5029b9a81b0f647792c50e20282d499b0c1cf4c",
+   "size": 1453854911,
+   "unpackedSize": 3627182080,
+   "sha256": "6a758d23f734a5c517216adc040f9c9e29c67449b7ff733baeacff595a91f3ca",
    "bbox": [
     -6.9372,
     41.2387,
     9.9,
     51.4288
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "gabon",
@@ -1453,16 +1453,16 @@
     "ga"
    ],
    "file": "gabon.valhalla.tar.gz",
-   "size": 5598753,
-   "unpackedSize": 13322240,
-   "sha256": "5dcd79d720abb18078b715ab9a9a4c8bcd1a562795b9fb2ff7398cd234ce578e",
+   "size": 5618467,
+   "unpackedSize": 13383680,
+   "sha256": "cb3a615db5ef1a6a03295cd1df61808c9b63ebd2a21d822310137717b6cacc92",
    "bbox": [
     7.3897,
     -5.9958,
     14.5514,
     2.3257
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "gcc-states",
@@ -1484,16 +1484,16 @@
     "sa"
    ],
    "file": "gcc-states.valhalla.tar.gz",
-   "size": 269481149,
-   "unpackedSize": 744529920,
-   "sha256": "481b9341b4e451954bfa2706819a7ad792ba057b1dce5b71c936967f7ef97a6e",
+   "size": 270789132,
+   "unpackedSize": 748052480,
+   "sha256": "e42548abd1af3b4783c0a854e07b1baacbccedc35b75271c37311fbf70a33bcd",
    "bbox": [
     34.4349,
     15.2475,
     60.9475,
     32.1965
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "georgia",
@@ -1505,16 +1505,16 @@
     "ge"
    ],
    "file": "georgia.valhalla.tar.gz",
-   "size": 42882114,
-   "unpackedSize": 106536960,
-   "sha256": "fd85feb32109565b42c03e3a27a2b62aa7a507bce55eaaacd500a7f60431ebc7",
+   "size": 43072089,
+   "unpackedSize": 106997760,
+   "sha256": "54ca18e338cdfbca43765e4ddfd5008caa1e924512163efa221b0d5652e4397b",
    "bbox": [
     39.8809,
     41.0512,
     46.7396,
     43.5899
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "germany",
@@ -1541,16 +1541,16 @@
     "de-th"
    ],
    "file": "germany.valhalla.tar.gz",
-   "size": 1335502611,
-   "unpackedSize": 3500646400,
-   "sha256": "5cca128238e0353d319c707af5dda2441b570406303ac8918dfcdea989cb6e79",
+   "size": 1338487303,
+   "unpackedSize": 3508817920,
+   "sha256": "41ec75e1da6dbb5aad6f402985187d5ca5c0b230c7d55bced1264f05762396ac",
    "bbox": [
     5.8644,
     47.2654,
     15.0508,
     55.1478
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "ghana",
@@ -1562,16 +1562,16 @@
     "gh"
    ],
    "file": "ghana.valhalla.tar.gz",
-   "size": 55718418,
-   "unpackedSize": 141936640,
-   "sha256": "97743e185f69145f8be84f065c1c59980773a2186d6d9c3a11fc612d076df3ae",
+   "size": 56047565,
+   "unpackedSize": 142929920,
+   "sha256": "99fe4e4a9d23a01b2d70320358e6264891909b3a543fdd29f7030dd68321dec3",
    "bbox": [
     -3.8074,
     3.7041,
     1.394,
     11.1777
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "greece",
@@ -1583,16 +1583,16 @@
     "gr"
    ],
    "file": "greece.valhalla.tar.gz",
-   "size": 216097567,
-   "unpackedSize": 511959040,
-   "sha256": "577a8e6b0eb704736214d95daaaf535bd4ce31c7c75478108ae5b94068f89bd9",
+   "size": 216210599,
+   "unpackedSize": 512256000,
+   "sha256": "563c8ac7f375674edb82f910b6e999707aab35eaeeb361fd55b55c9ce5491c22",
    "bbox": [
     18.9706,
     34.5911,
     29.6568,
     41.7495
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "greenland",
@@ -1604,16 +1604,16 @@
     "gl"
    ],
    "file": "greenland.valhalla.tar.gz",
-   "size": 965486,
+   "size": 966597,
    "unpackedSize": 2867200,
-   "sha256": "1803f4f7c3702de8de9d22055aad7d4f784b14035ccbc6420b8ea764e4a0b437",
+   "sha256": "5e7f3179ba6d826367afedbfdbf3fc8b320edd91682b7d0236a011a7ad049129",
    "bbox": [
     -75.3894,
     58.6717,
     -9.4544,
     84.4436
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "guadeloupe",
@@ -1625,16 +1625,16 @@
     "fr-gp"
    ],
    "file": "guadeloupe.valhalla.tar.gz",
-   "size": 5931355,
-   "unpackedSize": 15605760,
-   "sha256": "7deb26d2f21b9a4457ccd54fd5b005c5cded75c479f717bbd4cb85bfe55f50fa",
+   "size": 5937467,
+   "unpackedSize": 15616000,
+   "sha256": "4379e3c3381ba09ff91802f605bf53dba6c8a85a37b0d655f9a839662fdc4c38",
    "bbox": [
     -62.1524,
     15.4907,
     -60.6047,
     16.8243
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "guatemala",
@@ -1646,16 +1646,16 @@
     "gt"
    ],
    "file": "guatemala.valhalla.tar.gz",
-   "size": 52807677,
-   "unpackedSize": 132689920,
-   "sha256": "0ae2c3b7ebeba6b017ff5d5bb1ef9629ffbae6f7658de90d6bf0aa139188ac38",
+   "size": 52860195,
+   "unpackedSize": 132782080,
+   "sha256": "3903cb3a0ef0eee13ead817a08a3d34f1ab609584aa59f6cd7de46388fb38a72",
    "bbox": [
     -92.733,
     12.7417,
     -87.9518,
     17.8353
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "guernsey-jersey",
@@ -1669,16 +1669,16 @@
     "je"
    ],
    "file": "guernsey-jersey.valhalla.tar.gz",
-   "size": 1763732,
+   "size": 1763880,
    "unpackedSize": 4700160,
-   "sha256": "1e59b803572dcabda89545f05d0e988c0f5ecc37c11536a2ce42b7a7fc9ded9f",
+   "sha256": "02f69279d4a2cbde81013c195313f04506caa4b6aefbea56168ab4404f010eb1",
    "bbox": [
     -3.5733,
     49.0038,
     -1.7916,
     50.0695
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "guinea",
@@ -1690,16 +1690,16 @@
     "gn"
    ],
    "file": "guinea.valhalla.tar.gz",
-   "size": 38672901,
-   "unpackedSize": 86118400,
-   "sha256": "5916cf38457b75c3a691f560667fea72c8801f386e682983cf66eacc1a048316",
+   "size": 38878970,
+   "unpackedSize": 86732800,
+   "sha256": "42a93c06b7ece35de80b24aa2477835e6065956f8b28dc20e7a5234fa267f391",
    "bbox": [
     -16.8571,
     7.1833,
     -7.6273,
     12.6832
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "guinea-bissau",
@@ -1711,16 +1711,16 @@
     "gw"
    ],
    "file": "guinea-bissau.valhalla.tar.gz",
-   "size": 3848856,
-   "unpackedSize": 8499200,
-   "sha256": "6576b475bd48e6839684ce316dc9392e483c7097442fa4fdc64f59efd68184b9",
+   "size": 3849072,
+   "unpackedSize": 8519680,
+   "sha256": "d2dfbc0e3f71d805cd42338706764a60604dbd6063487536abf988d8277c0bee",
    "bbox": [
     -16.9643,
     10.1449,
     -13.6292,
     12.6936
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "guyana",
@@ -1732,16 +1732,16 @@
     "gy"
    ],
    "file": "guyana.valhalla.tar.gz",
-   "size": 3739069,
-   "unpackedSize": 9994240,
-   "sha256": "b3f6425fa0948cd7e3e0d2e93b19948a464edabd8461c7eaeae350d16bc79107",
+   "size": 3767601,
+   "unpackedSize": 10065920,
+   "sha256": "65075942b063f78efa40a857e609df32bbac84e8546f88f79ea9d422210610a2",
    "bbox": [
     -61.421,
     1.1494,
     -56.4232,
     9.1825
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "guyane",
@@ -1753,16 +1753,16 @@
     "fr-gf"
    ],
    "file": "guyane.valhalla.tar.gz",
-   "size": 2690869,
-   "unpackedSize": 6789120,
-   "sha256": "54e7779fc60dce31654c025414df4d81886ffe248e411c36691ffbdca80dc063",
+   "size": 2696479,
+   "unpackedSize": 6809600,
+   "sha256": "f973d3d271372469e0edeaef46be8c7768d42781935d91d051bbefe78aaff7f9",
    "bbox": [
     -54.623,
     2.0931,
     -50.8667,
     6.3703
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "haiti-and-domrep",
@@ -1776,16 +1776,16 @@
     "ht"
    ],
    "file": "haiti-and-domrep.valhalla.tar.gz",
-   "size": 45928157,
-   "unpackedSize": 121057280,
-   "sha256": "469bb29558c65ce763f33eea4e232929760ab2e74042869deeb80a825868c737",
+   "size": 46054158,
+   "unpackedSize": 121395200,
+   "sha256": "adad829a09c294b1e558b2df5c52212dd2ce7decc85f84f158a39f9664211c8c",
    "bbox": [
     -74.8253,
     16.999,
     -68.0548,
     21.4531
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "honduras",
@@ -1797,16 +1797,16 @@
     "hn"
    ],
    "file": "honduras.valhalla.tar.gz",
-   "size": 31628818,
-   "unpackedSize": 78274560,
-   "sha256": "18c63a5b2e1d72f50d33c4858953e4b1fbf9453df083e5e94e1d5d249c4d88de",
+   "size": 31670427,
+   "unpackedSize": 78356480,
+   "sha256": "ac52e2a8e34fb922a2c07c54d80616cb6656e1af2d7f3a1ee8618638897fcc36",
    "bbox": [
     -89.3601,
     12.9694,
     -81.6614,
     17.9317
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "hungary",
@@ -1818,16 +1818,16 @@
     "hu"
    ],
    "file": "hungary.valhalla.tar.gz",
-   "size": 115294837,
-   "unpackedSize": 293048320,
-   "sha256": "25fed62f721fc24cca84362b3b2c79ed8718e3f63ec7299ee5dea433e484a44b",
+   "size": 115463821,
+   "unpackedSize": 293488640,
+   "sha256": "e93ff19cfcd7492e0319b900964e16fe6cadc3c34377462b11be9466096b6d8b",
    "bbox": [
     16.1085,
     45.7321,
     22.9065,
     48.5892
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "iceland",
@@ -1839,16 +1839,16 @@
     "is"
    ],
    "file": "iceland.valhalla.tar.gz",
-   "size": 13092522,
-   "unpackedSize": 30883840,
-   "sha256": "afe2d72eb202a81fd709224a89e276787f43a75490f0e2ddd4ecbbccf6ba79df",
+   "size": 13111509,
+   "unpackedSize": 30935040,
+   "sha256": "864cd42c4276d88a4cdf375d9dd7e7bf8176f58655b2340dd76786a9cdccbf72",
    "bbox": [
     -25.7,
     62.8455,
     -12.4171,
     67.5008
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "india",
@@ -1867,16 +1867,16 @@
     "in-west"
    ],
    "file": "india.valhalla.tar.gz",
-   "size": 1700277523,
-   "unpackedSize": 4433684480,
-   "sha256": "d74280bd8b399f935628cf2cfb9847bebb11504f4effb1bbac27ce7f983e4edf",
+   "size": 1705700666,
+   "unpackedSize": 4447866880,
+   "sha256": "58d646c3acfa22272a1213419d81c0482b3ff8bd726aeffd642dacdb1e8087f1",
    "bbox": [
     67.6746,
     5.8961,
     97.4199,
     35.7309
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "indonesia",
@@ -1920,16 +1920,16 @@
     "id-yo"
    ],
    "file": "indonesia.valhalla.tar.gz",
-   "size": 759015121,
-   "unpackedSize": 1985648640,
-   "sha256": "3a2a3e05b9670f26376eafc3cb1c4a0ac7e237b8ba8a3cd13e6bc23d41f71bb5",
+   "size": 759703246,
+   "unpackedSize": 1986672640,
+   "sha256": "70de4f5e7e56903f7a72afa4d938cec89287da867403e6117534c77d82e830de",
    "bbox": [
     92.7648,
     -11.6066,
     141.0217,
     6.9993
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "iran",
@@ -1941,16 +1941,16 @@
     "ir"
    ],
    "file": "iran.valhalla.tar.gz",
-   "size": 298942876,
-   "unpackedSize": 795166720,
-   "sha256": "f60cdf0046cd8e016337b4a0ef314ee8d50e11f874da9a385ae6964b5b8d1feb",
+   "size": 299382254,
+   "unpackedSize": 796385280,
+   "sha256": "ffa709769b173e7eeb71296cd180153b72b304f5c34510c52f778f2a5720b59d",
    "bbox": [
     44.023,
     24.0395,
     63.3541,
     39.7904
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "iraq",
@@ -1962,16 +1962,16 @@
     "iq"
    ],
    "file": "iraq.valhalla.tar.gz",
-   "size": 96263752,
-   "unpackedSize": 268492800,
-   "sha256": "977a44b19cca7207fee79952344fa2508f60615d645783a97cc75dac22775e5c",
+   "size": 98387798,
+   "unpackedSize": 274165760,
+   "sha256": "64193b7a1e68bc18b4e4c498dd8c3ba6989d735774798adddf6a4f6c72f4617c",
    "bbox": [
     38.784,
     29.0177,
     49.5511,
     37.3906
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "ireland-and-northern-ireland",
@@ -1983,16 +1983,16 @@
     "ie"
    ],
    "file": "ireland-and-northern-ireland.valhalla.tar.gz",
-   "size": 170645306,
-   "unpackedSize": 454133760,
-   "sha256": "566950d5bc8f46453384c6a623ee5f809c0a6023fe09a119f045576e91a40b79",
+   "size": 171244349,
+   "unpackedSize": 455854080,
+   "sha256": "09e128003c9ab9646fdc6287aa7347033df09bd34734b72b40468bdf4c3edd8a",
    "bbox": [
     -14.4022,
     49.6,
     -5.0593,
     56.8655
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "isle-of-man",
@@ -2004,16 +2004,16 @@
     "im"
    ],
    "file": "isle-of-man.valhalla.tar.gz",
-   "size": 1619107,
-   "unpackedSize": 4239360,
-   "sha256": "93aac3cbfaec19c6124e1eaadbf4a095c57e4782d456c3fb8298b5dc5a39d557",
+   "size": 1631734,
+   "unpackedSize": 4270080,
+   "sha256": "2b4cec294c6a77549371e33b2cb1037fb173529051e20dbf2dac35b9f75aa4e9",
    "bbox": [
     -5.4346,
     53.7324,
     -3.6887,
     54.6706
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "israel-and-palestine",
@@ -2027,16 +2027,16 @@
     "ps"
    ],
    "file": "israel-and-palestine.valhalla.tar.gz",
-   "size": 57206040,
-   "unpackedSize": 145786880,
-   "sha256": "f61b009ab095acb2af4c21980ce76bd4a40b179c4f6eb50fe49721fd8fee384f",
+   "size": 57537789,
+   "unpackedSize": 146647040,
+   "sha256": "6ac6889371040b9942c484c25eadf75b27326b25e8f65ec4da8ab069eee50d19",
    "bbox": [
     33.9999,
     29.4396,
     35.9153,
     33.4544
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "italy",
@@ -2071,16 +2071,16 @@
     "va"
    ],
    "file": "italy.valhalla.tar.gz",
-   "size": 707292405,
-   "unpackedSize": 1769984000,
-   "sha256": "ec27da4c81cec0ba65e31865dbeceeca051eaea3957ed3d813289420e2080da5",
+   "size": 709222215,
+   "unpackedSize": 1775011840,
+   "sha256": "db8338d278190c218fbaec333e941189c0124dff8feb6b1a953dfd80a7564a8f",
    "bbox": [
     6.6027,
     35.0764,
     19.125,
     47.1001
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "ivory-coast",
@@ -2092,16 +2092,16 @@
     "ci"
    ],
    "file": "ivory-coast.valhalla.tar.gz",
-   "size": 37373568,
-   "unpackedSize": 91719680,
-   "sha256": "98a0035c3b30b38c9f1ad09839951294b51b8f215b0896d72cc2b1fcb4239fb6",
+   "size": 37551484,
+   "unpackedSize": 92221440,
+   "sha256": "7d33828558acfb9104adb36d5dd774bd735ea5635e14bfea93f77aca3954a2da",
    "bbox": [
     -8.6339,
     4.1419,
     -2.4762,
     10.7503
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "jamaica",
@@ -2113,16 +2113,16 @@
     "jm"
    ],
    "file": "jamaica.valhalla.tar.gz",
-   "size": 9729435,
-   "unpackedSize": 23889920,
-   "sha256": "b9ba2b3493d6c35f61cc7542453f2f79cd855e6ff9c8753fea4c497cc7f38707",
+   "size": 9750098,
+   "unpackedSize": 23941120,
+   "sha256": "304dd51ca510a56b5f42c8238754d9f4d43c003ef5e7a4ed3c233d7a60e6799c",
    "bbox": [
     -78.85,
     16.35,
     -75.51,
     19.16
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "japan",
@@ -2144,16 +2144,16 @@
     "jp-tohoku"
    ],
    "file": "japan.valhalla.tar.gz",
-   "size": 1051094660,
-   "unpackedSize": 2831616000,
-   "sha256": "7557e36dbcfc02f3d0b1442219075a212453b06f43a437538a9e940d08d8fe1c",
+   "size": 1054475653,
+   "unpackedSize": 2840668160,
+   "sha256": "8e5c9ffe5cef332dff2fc4f1fb0c81e648265025d384a87b6874cf2cee8906b0",
    "bbox": [
     122.5607,
     20.0823,
     154.4709,
     45.8154
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "jordan",
@@ -2165,16 +2165,16 @@
     "jo"
    ],
    "file": "jordan.valhalla.tar.gz",
-   "size": 28432110,
-   "unpackedSize": 73072640,
-   "sha256": "43adaf0d067b4b2ad3b682bcaee39565764fca72e203faeec5c87f1d6fd46fa5",
+   "size": 28752248,
+   "unpackedSize": 73984000,
+   "sha256": "2a8cc2ee737e42a8a60e068c9e72a1068b4dc5dbc27352aad803cf5fc7b76330",
    "bbox": [
     34.8689,
     29.1821,
     39.3102,
     33.3792
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "kazakhstan",
@@ -2186,16 +2186,16 @@
     "kz"
    ],
    "file": "kazakhstan.valhalla.tar.gz",
-   "size": 103947009,
-   "unpackedSize": 268707840,
-   "sha256": "085003787fc0d1f0e6fb5fb670fae0b87d4980c81b186c90a8fc1bfc54caa6bb",
+   "size": 107477765,
+   "unpackedSize": 277934080,
+   "sha256": "d623e738df299cd3dba3262d3d688a7c8bf0a5985e41e31c7957f1ebe3825691",
    "bbox": [
     46.423,
     40.5535,
     87.3536,
     55.508
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "kenya",
@@ -2207,16 +2207,16 @@
     "ke"
    ],
    "file": "kenya.valhalla.tar.gz",
-   "size": 104991899,
-   "unpackedSize": 243896320,
-   "sha256": "91238fa3d7663e5ef83845cd616e46abd09b68a941a3f18be51c6a65f99e9991",
+   "size": 105075037,
+   "unpackedSize": 244070400,
+   "sha256": "5be4ba48af6a7702cf7d2b0131bd95e46756c2677b8e9b0d4c64b3dbddbba564",
    "bbox": [
     33.8679,
     -4.8163,
     41.9768,
     4.6299
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "kiribati",
@@ -2228,16 +2228,16 @@
     "ki"
    ],
    "file": "kiribati.valhalla.tar.gz",
-   "size": 349765,
-   "unpackedSize": 890880,
-   "sha256": "8672dcaea14e56fe59a7746121235e24ca95280ed274bd9ff4e2c31026fd51a0",
+   "size": 366706,
+   "unpackedSize": 931840,
+   "sha256": "e900dc1f153f89286eaa5321a53819d8c1d1bce48dd7ae3bea123b8d79ebfd46",
    "bbox": [
     -180.0,
     -13.8383,
     180.0,
     6.4723
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "kosovo",
@@ -2249,16 +2249,16 @@
     "kos"
    ],
    "file": "kosovo.valhalla.tar.gz",
-   "size": 16045396,
-   "unpackedSize": 39127040,
-   "sha256": "4ee8d9d36340c6d886a74fb548e86b35363b7e7ea6cc98deb85bdca70e96e22b",
+   "size": 16075149,
+   "unpackedSize": 39208960,
+   "sha256": "95a07dd5f28bdb02d7e519f36cda896234ce12f1bb5f1aad649ef520df4a24f7",
    "bbox": [
     20.0136,
     41.8541,
     21.7933,
     43.2775
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "kyrgyzstan",
@@ -2270,16 +2270,16 @@
     "kg"
    ],
    "file": "kyrgyzstan.valhalla.tar.gz",
-   "size": 21371574,
-   "unpackedSize": 53688320,
-   "sha256": "7afe69bc82d6df00d91402794844e6c3231a830a84e9f2f1c282df5532acafcb",
+   "size": 21546006,
+   "unpackedSize": 54138880,
+   "sha256": "bf609ddfbb736745b205013734f8d2f15d0946cd9fd18c469e43f908f9f47be3",
    "bbox": [
     69.2551,
     39.1514,
     80.2771,
     43.2812
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "laos",
@@ -2291,16 +2291,16 @@
     "la"
    ],
    "file": "laos.valhalla.tar.gz",
-   "size": 28393030,
-   "unpackedSize": 64133120,
-   "sha256": "467a614906c04cf73c893bd66fbf1501389813b6faeaf76fae4d761aa1733a83",
+   "size": 28553375,
+   "unpackedSize": 64491520,
+   "sha256": "1037406eb56385602105fd903620561ba5df7e30fb5c989def921733e3fa48d8",
    "bbox": [
     100.0828,
     13.9016,
     107.6503,
     22.5282
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "latvia",
@@ -2312,16 +2312,16 @@
     "lv"
    ],
    "file": "latvia.valhalla.tar.gz",
-   "size": 47583561,
-   "unpackedSize": 120647680,
-   "sha256": "1ad5d216a75b5c3ef6925bc9a40bbe6375d412c990c93545aac0f60d2b4ca8ef",
+   "size": 47708640,
+   "unpackedSize": 120985600,
+   "sha256": "ab5ac8e876e1805070208f6538382f29ee75269ebde48bc4ead7179ff975f662",
    "bbox": [
     19.7335,
     55.6611,
     28.255,
     58.0947
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "lebanon",
@@ -2333,16 +2333,16 @@
     "lb"
    ],
    "file": "lebanon.valhalla.tar.gz",
-   "size": 26081681,
-   "unpackedSize": 62187520,
-   "sha256": "235e1f72a6aff752c07f0ca37a54edfb4f7b27dc549bb168833fde2e92300f93",
+   "size": 26140052,
+   "unpackedSize": 62361600,
+   "sha256": "0d0e288f7a898502c056c6695f670a11d401a6f17600663cb14a59e5d25f313f",
    "bbox": [
     34.768,
     33.053,
     36.6367,
     34.8025
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "lesotho",
@@ -2354,16 +2354,16 @@
     "ls"
    ],
    "file": "lesotho.valhalla.tar.gz",
-   "size": 13282586,
-   "unpackedSize": 31385600,
-   "sha256": "7d68523119804e7203e8fc50744f332d8949e9371960e399fd7579cfbe9ce415",
+   "size": 13291141,
+   "unpackedSize": 31426560,
+   "sha256": "8924d67623e3a09298c19768083d28cf9373499bb73bdc210e39ba1c88c37778",
    "bbox": [
     27.0092,
     -30.6847,
     29.4639,
     -28.5673
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "liberia",
@@ -2375,16 +2375,16 @@
     "lr"
    ],
    "file": "liberia.valhalla.tar.gz",
-   "size": 7593807,
-   "unpackedSize": 17295360,
-   "sha256": "5ba5cd36873fac612124479204094b66d02ad6197566b356785b3dddf3d4e29d",
+   "size": 7605177,
+   "unpackedSize": 17315840,
+   "sha256": "dca2cbadf361962f412c4ba18e3fd06b3ed6e0e2772ddfe0f0f1b5d07d7d183c",
    "bbox": [
     -14.9545,
     -0.681,
     -7.2457,
     8.5702
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "libya",
@@ -2396,16 +2396,16 @@
     "ly"
    ],
    "file": "libya.valhalla.tar.gz",
-   "size": 48168865,
-   "unpackedSize": 129167360,
-   "sha256": "4df8f91e63566cf83641a73337111fbcec3e1b4ae531c2008ed3262f3d4c4b5d",
+   "size": 48251905,
+   "unpackedSize": 129423360,
+   "sha256": "c6745c84901d7d3db94c25a673f038e503f975ac492d0f689544eeca24f9ab59",
    "bbox": [
     9.3744,
     19.4509,
     25.4073,
     33.5797
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "liechtenstein",
@@ -2417,16 +2417,16 @@
     "li"
    ],
    "file": "liechtenstein.valhalla.tar.gz",
-   "size": 899415,
-   "unpackedSize": 2324480,
-   "sha256": "fcffd3f470e90d682c94e8eb2f9900d4efbbbcc7883c27c3e0f47754301dae08",
+   "size": 900860,
+   "unpackedSize": 2334720,
+   "sha256": "f093650da5d5626a683a43b0fa72363d39e4f03bb8c285420b8cebcffd2a5490",
    "bbox": [
     9.4711,
     47.0477,
     9.6362,
     47.2713
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "lithuania",
@@ -2438,16 +2438,16 @@
     "lt"
    ],
    "file": "lithuania.valhalla.tar.gz",
-   "size": 64450388,
-   "unpackedSize": 166881280,
-   "sha256": "65d433b999ad056eceb5010ac972aeb3f8557cdfdbc02daef93b54851bd5ab4b",
+   "size": 64699126,
+   "unpackedSize": 167567360,
+   "sha256": "c2bbf892d1dde39f621a5d53fa38a497cf930d6ae69de2803f26671847e1403d",
    "bbox": [
     20.6186,
     53.8922,
     26.8387,
     56.4533
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "luxembourg",
@@ -2459,16 +2459,16 @@
     "lu"
    ],
    "file": "luxembourg.valhalla.tar.gz",
-   "size": 11253716,
-   "unpackedSize": 27351040,
-   "sha256": "5ef4b5d4a3b98f7e161b2935c8b90b0fbaaa37e9099b22d48604c4b48eb99042",
+   "size": 11269029,
+   "unpackedSize": 27392000,
+   "sha256": "dfc23d67171131a67b8ce273d6e03e8b36d96a8f808c0af901fd9a1485a1c05e",
    "bbox": [
     5.733,
     49.4455,
     6.5322,
     50.185
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "macedonia",
@@ -2480,16 +2480,16 @@
     "mk"
    ],
    "file": "macedonia.valhalla.tar.gz",
-   "size": 13940969,
-   "unpackedSize": 32522240,
-   "sha256": "66c6a9397ab53bfec8c0e5f11053ed23430000c6541a129c2db46f58a17c4523",
+   "size": 14042423,
+   "unpackedSize": 32737280,
+   "sha256": "e00ac79c3aeff1abcf4b65be888e56a41d0859d4a779fa81463414bea617a976",
    "bbox": [
     20.4467,
     40.8476,
     23.0401,
     42.3797
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "madagascar",
@@ -2501,16 +2501,16 @@
     "mg"
    ],
    "file": "madagascar.valhalla.tar.gz",
-   "size": 54166630,
-   "unpackedSize": 119982080,
-   "sha256": "2c73ba0a5d72172e5834dd9e917d1ee075a9c94bece97dd39d3f60e45c253b30",
+   "size": 54571435,
+   "unpackedSize": 120852480,
+   "sha256": "cab63cbca60db9af797a34e2f325362bb35a0caa38907d3076bbb0bc54387a2c",
    "bbox": [
     42.3012,
     -26.5823,
     51.1484,
     -11.0275
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "malawi",
@@ -2522,16 +2522,16 @@
     "mw"
    ],
    "file": "malawi.valhalla.tar.gz",
-   "size": 54867502,
-   "unpackedSize": 122726400,
-   "sha256": "75924caf8efe5b44692ac8c30613eb35f4bf6f86319d7f64ecb4bc029e422419",
+   "size": 54974648,
+   "unpackedSize": 123043840,
+   "sha256": "7406cd7cdb96d6454fb1aaa581ee50d6ec820756c72b30abcf2d6f259046d52c",
    "bbox": [
     32.6644,
     -17.1332,
     35.9294,
     -9.3627
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "malaysia-singapore-brunei",
@@ -2547,16 +2547,16 @@
     "sg"
    ],
    "file": "malaysia-singapore-brunei.valhalla.tar.gz",
-   "size": 231738670,
-   "unpackedSize": 620820480,
-   "sha256": "1002c36f446f0daf3c798af59ad55d952a9a4cf762ffa50b08491e45363f91fc",
+   "size": 232344759,
+   "unpackedSize": 622366720,
+   "sha256": "a2cf8a148a7a354a2a19edc76ba12d4008070c143464276d884d56a048cc648d",
    "bbox": [
     99.2561,
     0.8308,
     119.6683,
     7.7368
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "maldives",
@@ -2568,16 +2568,16 @@
     "mv"
    ],
    "file": "maldives.valhalla.tar.gz",
-   "size": 1769324,
-   "unpackedSize": 5355520,
-   "sha256": "f15a98eb320d7b7cca4678e0f4219e764fc998712bcb50cefc354466052e2dac",
+   "size": 1775190,
+   "unpackedSize": 5365760,
+   "sha256": "8f48ef64d639a57a2f180658d0374c9d6d495eba5ea8b078d8342d6dd8aef178",
    "bbox": [
     71.7,
     -1.36,
     74.5,
     7.69
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "mali",
@@ -2589,16 +2589,16 @@
     "ml"
    ],
    "file": "mali.valhalla.tar.gz",
-   "size": 70548344,
-   "unpackedSize": 169410560,
-   "sha256": "edeefd44967d71a499be9792fd6a4f256ec03eb3e7081af78a0d8bb420d6d98b",
+   "size": 70696904,
+   "unpackedSize": 169779200,
+   "sha256": "4a7b53f72f5b48797f220714b57b76deef9038694e51948d13d2432aa1b89075",
    "bbox": [
     -12.247,
     10.1176,
     4.3303,
     25.095
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "malta",
@@ -2610,16 +2610,16 @@
     "mt"
    ],
    "file": "malta.valhalla.tar.gz",
-   "size": 3963320,
-   "unpackedSize": 10547200,
-   "sha256": "373f9fa23f67acb55ad42cb278a2a89d8b6b5b0be938c064ba81861dfc6d31be",
+   "size": 3990045,
+   "unpackedSize": 10639360,
+   "sha256": "9ebd9552a28fc47a29c7981dd7c11a4bd29d45659ad9f9dd7978c08159b35857",
    "bbox": [
     14.0,
     35.5198,
     14.8561,
     36.333
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "marshall-islands",
@@ -2631,16 +2631,16 @@
     "mh"
    ],
    "file": "marshall-islands.valhalla.tar.gz",
-   "size": 245137,
-   "unpackedSize": 675840,
-   "sha256": "faab9c2976e4d9223f7b59d35ae585cfa1a28d5f705650b3cdad3b9012a4b3cf",
+   "size": 254493,
+   "unpackedSize": 696320,
+   "sha256": "047d720368b8b29e3434150299722993e6b3a7a922d80b74a42ca72b43746a2c",
    "bbox": [
     156.8453,
     1.7773,
     175.5118,
     17.9461
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "martinique",
@@ -2652,16 +2652,16 @@
     "fr-mq"
    ],
    "file": "martinique.valhalla.tar.gz",
-   "size": 5074278,
-   "unpackedSize": 13076480,
-   "sha256": "a1b6f8203ffd17b0513824a6e74517ca5101e7b1c17ce2b9c40d0deea49970e8",
+   "size": 5073934,
+   "unpackedSize": 13066240,
+   "sha256": "16a3c1731419a59d6f5277b66b3fd9ece68f1dbb12badfbe520d45607472801c",
    "bbox": [
     -61.6306,
     14.1339,
     -60.4275,
     15.1517
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "mauritania",
@@ -2673,16 +2673,16 @@
     "mr"
    ],
    "file": "mauritania.valhalla.tar.gz",
-   "size": 13284919,
-   "unpackedSize": 36106240,
-   "sha256": "3bac7ff11197f07c9aa57f7f93c8bab885cdfd716c606c1a6aadbc898ae9ca0a",
+   "size": 13346177,
+   "unpackedSize": 36259840,
+   "sha256": "a7ae77de3e6b95e8a22ac3deb4c10d3cc3c5c4c135b5a9978d4f9807adc7537a",
    "bbox": [
     -17.3502,
     14.7158,
     -4.8161,
     27.3361
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "mauritius",
@@ -2694,16 +2694,16 @@
     "mu"
    ],
    "file": "mauritius.valhalla.tar.gz",
-   "size": 5747723,
-   "unpackedSize": 15708160,
-   "sha256": "b33fe504e3322a4d7bf7d7d5261e4f76311fe6046899fbb76db5893386a39043",
+   "size": 5754167,
+   "unpackedSize": 15728640,
+   "sha256": "4ac3250470f86d04146bd7c089700dd1efea29d991a23882fafac1d4b57149b7",
    "bbox": [
     53.5473,
     -22.2411,
     64.6699,
     -9.1836
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "mayotte",
@@ -2715,16 +2715,16 @@
     "fr-yt"
    ],
    "file": "mayotte.valhalla.tar.gz",
-   "size": 1294873,
-   "unpackedSize": 3164160,
-   "sha256": "c0d50d8f14865240f5291758dca0e1e8c437663878499dc6ddec813bbd6eae73",
+   "size": 1300572,
+   "unpackedSize": 3184640,
+   "sha256": "7b2c4cf62b0bb254694ba7843f4d844bf0075f08c4590b44778da57ce989f2af",
    "bbox": [
     44.6265,
     -13.4724,
     45.6784,
     -12.1441
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "mexico",
@@ -2736,16 +2736,16 @@
     "mx"
    ],
    "file": "mexico.valhalla.tar.gz",
-   "size": 674485321,
-   "unpackedSize": 1802332160,
-   "sha256": "4cd49c053899e6531314ae24ca846bb770c9447fb3b71c106d9bd6261e2ac56c",
+   "size": 674962112,
+   "unpackedSize": 1803509760,
+   "sha256": "bcb01a88e22cfbf7bfeaaeec43a15800552ade143454207698eee20499143eef",
    "bbox": [
     -132.4952,
     9.4567,
     -85.4909,
     32.7207
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "micronesia",
@@ -2757,16 +2757,16 @@
     "fm"
    ],
    "file": "micronesia.valhalla.tar.gz",
-   "size": 271675,
+   "size": 271738,
    "unpackedSize": 686080,
-   "sha256": "62c3b3001420cecc70fce6ca7b43bbf821ba8cf0ff7624ebd35fdcef59fd0126",
+   "sha256": "4b47f41958b4c04235618aee7ac7f5e474c19fdc42c60eafa5d7e6d61c7ef108",
    "bbox": [
     135.3124,
     -1.1474,
     165.6345,
     13.2192
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "moldova",
@@ -2778,16 +2778,16 @@
     "md"
    ],
    "file": "moldova.valhalla.tar.gz",
-   "size": 40598014,
-   "unpackedSize": 103976960,
-   "sha256": "62475b9537f81293062fa12fbf2bc0a4874de7980c9e4d58f6053dc6a469d3f1",
+   "size": 40678116,
+   "unpackedSize": 104181760,
+   "sha256": "fa828ae6171fd397b1952d709d6cb4207492c7275d81d8f23303855a51bbf0c5",
    "bbox": [
     26.6123,
     45.4616,
     30.1925,
     48.494
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "monaco",
@@ -2799,16 +2799,16 @@
     "mc"
    ],
    "file": "monaco.valhalla.tar.gz",
-   "size": 150022,
+   "size": 150210,
    "unpackedSize": 368640,
-   "sha256": "baae7a473eea6002ba362b204787b20703d4e84a870fc9b78fce4272149a98d1",
+   "sha256": "870fc837112043a2b20c699d59060832eca565f362ba7e7915a865cd0163ec26",
    "bbox": [
     7.4086,
     43.4838,
     7.5957,
     43.7529
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "mongolia",
@@ -2820,16 +2820,16 @@
     "mn"
    ],
    "file": "mongolia.valhalla.tar.gz",
-   "size": 22293010,
-   "unpackedSize": 55162880,
-   "sha256": "0b333dbb82b80a10f9d173e810a604f03816477173947e74fea4e0d67b86222b",
+   "size": 22558749,
+   "unpackedSize": 55674880,
+   "sha256": "f41cdb4456902cf9a3f6e92818f7e7dde947e53e17737cb1d994a2f5159a53db",
    "bbox": [
     87.7026,
     41.5003,
     120.0201,
     52.1958
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "montenegro",
@@ -2841,16 +2841,16 @@
     "me"
    ],
    "file": "montenegro.valhalla.tar.gz",
-   "size": 11591708,
-   "unpackedSize": 25815040,
-   "sha256": "9a13615d5ea34659951e9c13c8d71cc36334c63e792a4f45d4639e0c05261965",
+   "size": 11593601,
+   "unpackedSize": 25825280,
+   "sha256": "bc1ba503ad591c88174e49998227e078fdbecf261715b837cff9872aaee23c8c",
    "bbox": [
     18.1728,
     41.6162,
     20.3588,
     43.5622
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "morocco",
@@ -2864,16 +2864,16 @@
     "ma"
    ],
    "file": "morocco.valhalla.tar.gz",
-   "size": 154726096,
-   "unpackedSize": 369418240,
-   "sha256": "8610a0162c8a366cfab5e7577cc4daa1bc9eb35f0e2877b7813b50ada43e0b9e",
+   "size": 155024661,
+   "unpackedSize": 370237440,
+   "sha256": "2e904fc177fd22db447184f13f8ad466efd525d33528bf9f207508c29cf23d67",
    "bbox": [
     -18.1835,
     20.4037,
     -0.9936,
     36.0608
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "mozambique",
@@ -2885,16 +2885,16 @@
     "mz"
    ],
    "file": "mozambique.valhalla.tar.gz",
-   "size": 74271337,
-   "unpackedSize": 178616320,
-   "sha256": "01c55245968ed62ba8793ebfb2262519050d88d923b9bd1928844bf46bf3eb87",
+   "size": 74831341,
+   "unpackedSize": 180090880,
+   "sha256": "6070d01cd15d36cf986b0667be8d77312435c2d6e0a7d4a63b77f61dbfb86e6d",
    "bbox": [
     30.2074,
     -26.9384,
     42.5349,
     -9.9862
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "myanmar",
@@ -2906,16 +2906,16 @@
     "mm"
    ],
    "file": "myanmar.valhalla.tar.gz",
-   "size": 156936138,
-   "unpackedSize": 381050880,
-   "sha256": "521aa2f65ab2d73facedda00c23000cdd9c3820beca2a9390196cbd8b8598dfc",
+   "size": 157404374,
+   "unpackedSize": 382300160,
+   "sha256": "f74d3711dccd082c9ec8bdf096fb7b829a67c4d538dd68d9b4b957a648427ee8",
    "bbox": [
     90.6513,
     9.5102,
     101.1971,
     28.5748
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "namibia",
@@ -2927,16 +2927,16 @@
     "na"
    ],
    "file": "namibia.valhalla.tar.gz",
-   "size": 22196389,
-   "unpackedSize": 49797120,
-   "sha256": "9cf190e1b6532adfa1c1e54cb353802e73bfe5688a4909dc8ee002f489a69f39",
+   "size": 22297002,
+   "unpackedSize": 50032640,
+   "sha256": "bb83ff695f732988a306e8ae795ac19b02c4f9a87a8cbcd948352d082dba8548",
    "bbox": [
     9.7846,
     -30.2069,
     25.2659,
     -16.9168
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "nauru",
@@ -2948,16 +2948,16 @@
     "nr"
    ],
    "file": "nauru.valhalla.tar.gz",
-   "size": 73503,
+   "size": 73514,
    "unpackedSize": 184320,
-   "sha256": "883eb215c1312d46393da801be8f7d84f66ef025638071bf9a4249331563a1b9",
+   "sha256": "f261c6cbe0b71cfcc58ac718d9c4a4ba1d2cbbbb117cf703424279fd787b063a",
    "bbox": [
     163.7052,
     -3.7712,
     168.5599,
     2.6939
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "nepal",
@@ -2969,16 +2969,16 @@
     "np"
    ],
    "file": "nepal.valhalla.tar.gz",
-   "size": 65237802,
-   "unpackedSize": 142028800,
-   "sha256": "ba4e4453452ff3278c76fa61fc2d192a2c452216e22d75586b953fb2abcd04d5",
+   "size": 65361911,
+   "unpackedSize": 142274560,
+   "sha256": "539a1aec352e30916b9023ed8e95f758e64240aea24daa6051d353568ef2e95e",
    "bbox": [
     80.0491,
     26.3445,
     88.2221,
     30.4782
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "netherlands",
@@ -2990,16 +2990,16 @@
     "nl"
    ],
    "file": "netherlands.valhalla.tar.gz",
-   "size": 189495679,
-   "unpackedSize": 497152000,
-   "sha256": "336921a1aa8da95b5f9f0fe29c9386bee0ec8eb750a5b615c2f1d22f9da17f4f",
+   "size": 190041511,
+   "unpackedSize": 498595840,
+   "sha256": "41aa61e2a9d723a0c7f6a77255a1b871eaf2ea0452531a8aab137b913711608a",
    "bbox": [
     2.9361,
     50.7475,
     7.2305,
     54.0179
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "new-caledonia",
@@ -3011,16 +3011,16 @@
     "nc"
    ],
    "file": "new-caledonia.valhalla.tar.gz",
-   "size": 6667406,
-   "unpackedSize": 16404480,
-   "sha256": "fd4d3c186d891438d50084b9ee253bbac2b03797e68e3471c9fe8b807b7b37b4",
+   "size": 6667803,
+   "unpackedSize": 16414720,
+   "sha256": "8a27838efb312c6c65c86794bf9078431c5868897127f1d7d2739e33f83dec4a",
    "bbox": [
     157.9,
     -25.0,
     174.1,
     -16.9
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "new-zealand",
@@ -3032,16 +3032,16 @@
     "nz"
    ],
    "file": "new-zealand.valhalla.tar.gz",
-   "size": 73116542,
-   "unpackedSize": 177889280,
-   "sha256": "fce6b813cd172f575292b8af8ed6474368145fb10ef5d71f29b9a09e4ef965e0",
+   "size": 73351094,
+   "unpackedSize": 178513920,
+   "sha256": "f5a4148e7b1c0976994e1b1374e62ab23f7486c73187f325ce3c37166ae37273",
    "bbox": [
     -179.989,
     -56.7527,
     179.9999,
     -28.488
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "nicaragua",
@@ -3053,16 +3053,16 @@
     "ni"
    ],
    "file": "nicaragua.valhalla.tar.gz",
-   "size": 16829325,
-   "unpackedSize": 41154560,
-   "sha256": "fcf574c8109bede6463658f2b28c7413688fbd3ecf13db2104c0326f0d638a63",
+   "size": 16856714,
+   "unpackedSize": 41205760,
+   "sha256": "2003199afb225aad8ecbe997181a8e4cc745de6711ccee172f9818948ea03ff5",
    "bbox": [
     -87.9774,
     10.7018,
     -82.3786,
     15.1119
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "niger",
@@ -3074,16 +3074,16 @@
     "ne"
    ],
    "file": "niger.valhalla.tar.gz",
-   "size": 40014275,
-   "unpackedSize": 97802240,
-   "sha256": "de9313bacf195d7a3e260b1ecb4d003cce5e84fa54ddc19b19ae0c568686d34e",
+   "size": 40210052,
+   "unpackedSize": 98252800,
+   "sha256": "6648999018ba3e75f2bbe30e89da1d38e5b18fdf74774acf96d6f63d22959233",
    "bbox": [
     0.1197,
     11.6868,
     16.056,
     23.5686
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "nigeria",
@@ -3095,16 +3095,16 @@
     "ng"
    ],
    "file": "nigeria.valhalla.tar.gz",
-   "size": 273063067,
-   "unpackedSize": 685854720,
-   "sha256": "7a36bad5d0f4ff76cd82f620b26d39d5a7b9acd4648ccf23ee052001ef942a7e",
+   "size": 273893686,
+   "unpackedSize": 688015360,
+   "sha256": "10337eae0bc79b6cb989476a21c96b753ad396870f072aa4063a7f7649374f49",
    "bbox": [
     2.6645,
     2.674,
     14.6806,
     13.8987
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "niue",
@@ -3116,16 +3116,16 @@
     "nu"
    ],
    "file": "niue.valhalla.tar.gz",
-   "size": 96522,
+   "size": 96517,
    "unpackedSize": 225280,
-   "sha256": "62d6deb7d6763a6f19f3b7fd31bbfef6beb1973b8d210cf830ef51cc7769bdc4",
+   "sha256": "58b086c1737d91f1aec2e6e5ccc2f8616af65f198e707a720aa861e3c5d22213",
    "bbox": [
     -172.027,
     -22.4735,
     -166.2989,
     -16.6367
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "north-korea",
@@ -3137,16 +3137,16 @@
     "kp"
    ],
    "file": "north-korea.valhalla.tar.gz",
-   "size": 37690221,
-   "unpackedSize": 88104960,
-   "sha256": "31d3e570175fb34c31cc9c4f86352a39b6076720a9257ce77b357154762d3120",
+   "size": 37864482,
+   "unpackedSize": 88504320,
+   "sha256": "1e5c55fb05559db0a23e75da280486be3a0beb8800fc59138d7417715f9d99c1",
    "bbox": [
     123.697,
     37.611,
     131.6447,
     43.0204
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "norway",
@@ -3177,16 +3177,16 @@
     "no-21"
    ],
    "file": "norway.valhalla.tar.gz",
-   "size": 204845263,
-   "unpackedSize": 489472000,
-   "sha256": "9f8fb308973c92e873033dbc8e35975806959632846fcfde0803229cfd00c50f",
+   "size": 205493147,
+   "unpackedSize": 491223040,
+   "sha256": "898d0a100f6b74964051a085bb291a982100648966e57e5f359651a3279e0443",
    "bbox": [
     -11.368,
     57.5532,
     35.5271,
     81.052
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "pakistan",
@@ -3198,16 +3198,16 @@
     "pk"
    ],
    "file": "pakistan.valhalla.tar.gz",
-   "size": 204808986,
-   "unpackedSize": 542351360,
-   "sha256": "ff04941f8f6b3a7ae522d4116ca0144c46bcc6d885c33494513668b7f32b625b",
+   "size": 205737697,
+   "unpackedSize": 544481280,
+   "sha256": "3e89673fae41e85afe6872f489e05d63aeb03324780709cff634d273bba832e7",
    "bbox": [
     60.8217,
     23.3763,
     77.2243,
     37.1067
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "palau",
@@ -3219,16 +3219,16 @@
     "pw"
    ],
    "file": "palau.valhalla.tar.gz",
-   "size": 184071,
+   "size": 184067,
    "unpackedSize": 450560,
-   "sha256": "7494e3111906053159c1db676862eadcdbb0fcfc860b7696e62c23b221dd9fc9",
+   "sha256": "9de9f0a2e046d0e7d6f56345d9401c22825e5738e15795f4e779e84b97fc2a73",
    "bbox": [
     130.1034,
     1.6214,
     136.9541,
     11.4882
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "panama",
@@ -3240,16 +3240,16 @@
     "pa"
    ],
    "file": "panama.valhalla.tar.gz",
-   "size": 15526755,
-   "unpackedSize": 39751680,
-   "sha256": "32eb8c16a5314402344614fe36cdb907fd3c145d2464f5bbc5ecabec0543a9b9",
+   "size": 15618009,
+   "unpackedSize": 39976960,
+   "sha256": "ff490bb2e6db9e3b37fe54d06e9258d0b1122746fb2c18dbbc13b91330959eaa",
    "bbox": [
     -83.4646,
     6.644,
     -77.0813,
     11.2071
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "papua-new-guinea",
@@ -3261,16 +3261,16 @@
     "pg"
    ],
    "file": "papua-new-guinea.valhalla.tar.gz",
-   "size": 15560579,
-   "unpackedSize": 34621440,
-   "sha256": "65a9a7fbbe5b81cfce5c07d348dbcea8379f14bff2451a8d5a8c6010b0642256",
+   "size": 15564537,
+   "unpackedSize": 34641920,
+   "sha256": "7a869be43e8ef1c7ae16a4d61748637b5ef5f3359db40588896ffd702bfdcc9d",
    "bbox": [
     139.2014,
     -14.7485,
     162.8034,
     2.5878
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "paraguay",
@@ -3282,16 +3282,16 @@
     "py"
    ],
    "file": "paraguay.valhalla.tar.gz",
-   "size": 44398108,
-   "unpackedSize": 116183040,
-   "sha256": "1ef0f68df0124209a065ea0563986747d236a59e48f8e8582cafc0f8a45f4c56",
+   "size": 44439219,
+   "unpackedSize": 116285440,
+   "sha256": "951c30253c6f42930b46d2506520b3edde7ea7d383b2c7f6c90ca91b9aa53b3f",
    "bbox": [
     -62.6947,
     -27.6567,
     -54.2018,
     -19.2401
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "peru",
@@ -3303,16 +3303,16 @@
     "pe"
    ],
    "file": "peru.valhalla.tar.gz",
-   "size": 151890711,
-   "unpackedSize": 361809920,
-   "sha256": "68702593a5a27ad1d1d2ebeec3d1693e205318c930bc18c26ef37296ec77dc04",
+   "size": 152408599,
+   "unpackedSize": 363110400,
+   "sha256": "1c2b107f05bd0fc1a150f8343a1589ceb8e1682216169035772083dc3512cd0c",
    "bbox": [
     -86.0251,
     -20.3055,
     -68.5544,
     0.06
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "philippines",
@@ -3324,16 +3324,16 @@
     "ph"
    ],
    "file": "philippines.valhalla.tar.gz",
-   "size": 206519029,
-   "unpackedSize": 530257920,
-   "sha256": "b552093717d14cceb2166fb3ddb093fe7607c5f22d083a377a68836644fae4bd",
+   "size": 207042088,
+   "unpackedSize": 531589120,
+   "sha256": "138fad906b3d8c1b41587994cc907f6435d7fced3da1365202ef8f01dbafa5b5",
    "bbox": [
     112.1661,
     4.3827,
     127.0742,
     21.5302
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "pitcairn-islands",
@@ -3345,16 +3345,16 @@
     "pn"
    ],
    "file": "pitcairn-islands.valhalla.tar.gz",
-   "size": 26580,
+   "size": 26782,
    "unpackedSize": 614400,
-   "sha256": "7e9cb6cc5bd5a09df59cc6d4bb6c5ab55cd142448fd7d949357c673d3075ec65",
+   "sha256": "dce4152f42da567ba43a5245a35b7dbbe1490c49ccba7fc8c26cc5cfb07eae12",
    "bbox": [
     -133.0664,
     -27.664,
     -118.3448,
     -21.5961
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "poland",
@@ -3381,16 +3381,16 @@
     "pl-zp"
    ],
    "file": "poland.valhalla.tar.gz",
-   "size": 603858419,
-   "unpackedSize": 1576980480,
-   "sha256": "c5413e1b44ad2f449c0eab0209f9d57aa86b888380015196b718f56663f767bd",
+   "size": 606922983,
+   "unpackedSize": 1585192960,
+   "sha256": "d5d310cab24722d28448013330cde4da496191a7d35a107641075facf8b928c2",
    "bbox": [
     13.9902,
     48.9864,
     24.161,
     55.2283
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "polynesie-francaise",
@@ -3402,16 +3402,16 @@
     "pf"
    ],
    "file": "polynesie-francaise.valhalla.tar.gz",
-   "size": 4281830,
+   "size": 4280890,
    "unpackedSize": 12359680,
-   "sha256": "55bb8be9d62c070d5295649912990e220a9f195280e1e83dfbbeb3621ad5274d",
+   "sha256": "10e1be8077f8ad1fffcf4d284dc5938cc49fe08729d96529203fcce7db77053d",
    "bbox": [
     -158.5547,
     -31.541,
     -132.5391,
     -4.9158
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "portugal",
@@ -3423,16 +3423,16 @@
     "pt"
    ],
    "file": "portugal.valhalla.tar.gz",
-   "size": 194175693,
-   "unpackedSize": 470824960,
-   "sha256": "7a4c26e65e0f2e4ce5a74a5ca8f8fe4fe190098b1a3eb2c439105e582c530afb",
+   "size": 194602237,
+   "unpackedSize": 471797760,
+   "sha256": "8b9f671147dd20c152debee6860b5625bc107f831f9fa649f74cdbe86e55f057",
    "bbox": [
     -31.6,
     29.7,
     -6.1795,
     42.1639
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "puerto-rico",
@@ -3444,16 +3444,16 @@
     "pr"
    ],
    "file": "puerto-rico.valhalla.tar.gz",
-   "size": 25115923,
-   "unpackedSize": 66621440,
-   "sha256": "75a75c4db2ef994f071841030476296ff7c2211c7a37148c0898df5940f9db1d",
+   "size": 25173314,
+   "unpackedSize": 66775040,
+   "sha256": "335f7a4677fab592b85c6abbc2eaf349306e3e71c49d359326e0aa7726787e7b",
    "bbox": [
     -68.3102,
     17.5157,
     -65.0926,
     18.8127
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "reunion",
@@ -3465,16 +3465,16 @@
     "fr-re"
    ],
    "file": "reunion.valhalla.tar.gz",
-   "size": 7932783,
-   "unpackedSize": 19978240,
-   "sha256": "9ba6949e59a0a555190728e84b33b9103c6e1ac6344933a623f02e60ee360974",
+   "size": 7942742,
+   "unpackedSize": 20008960,
+   "sha256": "e6257938fdda23bdd7677ff2bbe309b94dd922c2dc901d57b1c8c311806e70cd",
    "bbox": [
     54.9469,
     -21.7292,
     56.12,
     -20.5859
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "romania",
@@ -3486,16 +3486,16 @@
     "ro"
    ],
    "file": "romania.valhalla.tar.gz",
-   "size": 149297338,
-   "unpackedSize": 356085760,
-   "sha256": "f70e7ffa8bd7f10f29f3e3db073443f108311e1d31069849b96dc021828788a1",
+   "size": 149831557,
+   "unpackedSize": 357406720,
+   "sha256": "33ce88bb0e8880406ae35413706b5c247903e82be043048d88597f85b002a980",
    "bbox": [
     20.2418,
     43.6125,
     30.279,
     48.2695
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "russia",
@@ -3586,16 +3586,16 @@
     "ua-43"
    ],
    "file": "russia.valhalla.tar.gz",
-   "size": 1169551078,
-   "unpackedSize": 2964357120,
-   "sha256": "69ab09c0f91ce5752213b5f87263db56a8cf880434454b816de1661fa7cfff08",
+   "size": 1172250030,
+   "unpackedSize": 2971002880,
+   "sha256": "ff9f13c8b32ffcdaa2e9ba1d6ee8993e9f1840e3a44d8c3836c3612d0c4d0f2e",
    "bbox": [
     -180.0,
     35.614,
     180.0,
     83.8313
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "rwanda",
@@ -3607,16 +3607,16 @@
     "rw"
    ],
    "file": "rwanda.valhalla.tar.gz",
-   "size": 18861293,
-   "unpackedSize": 41779200,
-   "sha256": "4f4d2ce8a0bd613517d676754bb24285d9287d5acaffc599361329c003895e40",
+   "size": 18898203,
+   "unpackedSize": 41861120,
+   "sha256": "8322e2aab8eb63b8797b18af5e48a0eeed4dccf81a7b2c4084254851bf3d7ebc",
    "bbox": [
     28.8593,
     -2.8487,
     30.9086,
     -1.0383
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "saint-helena-ascension-and-tristan-da-cunha",
@@ -3628,16 +3628,16 @@
     "sh"
    ],
    "file": "saint-helena-ascension-and-tristan-da-cunha.valhalla.tar.gz",
-   "size": 210350,
+   "size": 210508,
    "unpackedSize": 778240,
-   "sha256": "64bb90e3b66f00060973379cc0f9fca105374183dd94b0e7cfe39f68f95dacd4",
+   "sha256": "585c82539edac96ae6081027cb9bec82906da1482d5f4ba45979c93552ad4f52",
    "bbox": [
     -15.5703,
     -43.8325,
     -2.7813,
     -4.5912
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "samoa",
@@ -3649,16 +3649,16 @@
     "ws"
    ],
    "file": "samoa.valhalla.tar.gz",
-   "size": 802884,
+   "size": 804015,
    "unpackedSize": 2007040,
-   "sha256": "64338ed3bff74e16d75e8b34eb1637ab1ccf0dd55d258316964b630447c8f138",
+   "sha256": "797348724c6c0340f55f8c78fd7aa7b1a6a5eda930c0b97025fd160010c1dfe2",
    "bbox": [
     -174.5114,
     -15.8784,
     -170.5427,
     -10.9608
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "sao-tome-and-principe",
@@ -3670,16 +3670,16 @@
     "st"
    ],
    "file": "sao-tome-and-principe.valhalla.tar.gz",
-   "size": 384470,
+   "size": 384494,
    "unpackedSize": 931840,
-   "sha256": "c3f5d766b059bd615b7d3c777d2678b21663ed296003523d60909af245cc873f",
+   "sha256": "f6ff83ebf99d1b96dfc885e18e56296a60a44cd4bd8cea158ded140d45b8b707",
    "bbox": [
     5.2739,
     -0.5256,
     8.367,
     2.4403
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "senegal-and-gambia",
@@ -3693,16 +3693,16 @@
     "sn"
    ],
    "file": "senegal-and-gambia.valhalla.tar.gz",
-   "size": 63291764,
-   "unpackedSize": 168069120,
-   "sha256": "7e339680d095759c6c9c175ec0a6ee79691611f1bfa460d7162b0476e963a601",
+   "size": 63631582,
+   "unpackedSize": 169103360,
+   "sha256": "d53a60af119ec81d61d892fad0554cdbde7251f325faa977e909ddf97b80e87e",
    "bbox": [
     -19.8562,
     12.0151,
     -11.336,
     16.7009
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "serbia",
@@ -3714,16 +3714,16 @@
     "rs"
    ],
    "file": "serbia.valhalla.tar.gz",
-   "size": 80340080,
-   "unpackedSize": 188293120,
-   "sha256": "e42ff0900e81a867c8d5d9c37fd69ae9b4cdcb3ee09eb0f8c1775b475f8def93",
+   "size": 80486094,
+   "unpackedSize": 188631040,
+   "sha256": "bb94d13b012f4e2b1609f9167df5a314fc9fc45017f401ef620737d1609888f1",
    "bbox": [
     18.8089,
     42.2298,
     23.0103,
     46.1921
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "seychelles",
@@ -3735,16 +3735,16 @@
     "sc"
    ],
    "file": "seychelles.valhalla.tar.gz",
-   "size": 511200,
+   "size": 511397,
    "unpackedSize": 1280000,
-   "sha256": "f9ef9fbd6a954fb38af56763b81240bcfd0737611fd704180e2a5841533d9a20",
+   "sha256": "6bd6a5c13c0ecd81749ca604e54b40c972c482fda6dc5a555076dc8206bdb531",
    "bbox": [
     45.685,
     -12.5584,
     57.5743,
     -3.1724
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "sierra-leone",
@@ -3756,16 +3756,16 @@
     "sl"
    ],
    "file": "sierra-leone.valhalla.tar.gz",
-   "size": 10845591,
-   "unpackedSize": 24074240,
-   "sha256": "2852da407ff434f3cea1ac36f56858ddfe0de479e5bd9a48702a2194c1402a34",
+   "size": 10855793,
+   "unpackedSize": 24084480,
+   "sha256": "357670e807c8dc41dfd4fd5037619fc9b24ddb0fac70f898b90283a48a1e79d1",
    "bbox": [
     -14.7645,
     5.3916,
     -10.2558,
     10.0057
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "slovakia",
@@ -3777,16 +3777,16 @@
     "sk"
    ],
    "file": "slovakia.valhalla.tar.gz",
-   "size": 89377640,
-   "unpackedSize": 220016640,
-   "sha256": "299bb1a05d9b94e8ade37b8e60fd3d2f0641d7055a747c6f8833cdbd2cd35065",
+   "size": 90010028,
+   "unpackedSize": 221532160,
+   "sha256": "aa3210288bfb354f0c73009659d6c3b5aba480602b78d22312534a4b15003523",
    "bbox": [
     16.8307,
     47.7265,
     22.5705,
     49.6186
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "slovenia",
@@ -3798,16 +3798,16 @@
     "si"
    ],
    "file": "slovenia.valhalla.tar.gz",
-   "size": 54153009,
-   "unpackedSize": 130519040,
-   "sha256": "687e1c628c2d9ed16c3896fcbf758541f1a7b0befebe4f1702d8bd28c3fb455a",
+   "size": 54369210,
+   "unpackedSize": 131092480,
+   "sha256": "b80d5c7824efbaea25bcaf62968232013432b09bf3aec83db331fd53336d0fd6",
    "bbox": [
     13.3051,
     45.4208,
     16.6003,
     46.8796
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "solomon-islands",
@@ -3819,16 +3819,16 @@
     "sb"
    ],
    "file": "solomon-islands.valhalla.tar.gz",
-   "size": 2150065,
-   "unpackedSize": 4884480,
-   "sha256": "de5bc13e7a1de3d680e10c6659e2e2f11aff0d11c33d7e89f27d09331e9b9c26",
+   "size": 2155950,
+   "unpackedSize": 4894720,
+   "sha256": "ba41bf6e4ae4bca778e7a6a78fa0d21dd4d257377cbe2dc5f5fb9ec6b960ff61",
    "bbox": [
     154.5856,
     -16.1269,
     173.5934,
     -4.1399
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "somalia",
@@ -3842,16 +3842,16 @@
     "sol"
    ],
    "file": "somalia.valhalla.tar.gz",
-   "size": 69724620,
-   "unpackedSize": 151941120,
-   "sha256": "0aee83f3e5850eeb5f296d87e0fc29b0a2490908f403eae1336b3824eb99a1cc",
+   "size": 69791399,
+   "unpackedSize": 152156160,
+   "sha256": "2d7da2766e8f3fe2233fd842cbb48992d15d8befd207665eeb20ff44879250d3",
    "bbox": [
     40.9749,
     -1.8168,
     52.4487,
     12.5118
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "south-africa",
@@ -3863,16 +3863,16 @@
     "za"
    ],
    "file": "south-africa.valhalla.tar.gz",
-   "size": 313771285,
-   "unpackedSize": 794429440,
-   "sha256": "4df10254669a93faf11c60682a594008bbcbee7cfd58b1770af5b8c3eb109d50",
+   "size": 314194847,
+   "unpackedSize": 795453440,
+   "sha256": "b4a7f325a55503c2029e2cf487cd915e4f2795e3f45ecbc2076eb33a1f326f89",
    "bbox": [
     15.9961,
     -47.5849,
     39.2426,
     -22.1174
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "south-korea",
@@ -3884,16 +3884,16 @@
     "kr"
    ],
    "file": "south-korea.valhalla.tar.gz",
-   "size": 222207807,
-   "unpackedSize": 577167360,
-   "sha256": "ed6d5daf407834ed3141e9788c67a308631ab2bb2cd35138b92971f06e1a67a1",
+   "size": 224008393,
+   "unpackedSize": 581816320,
+   "sha256": "6a8bddb08a2d6d304133bf8fb0f838e41e3222ee03ae012180dabccb2b9c5c53",
    "bbox": [
     124.3188,
     32.3608,
     132.3386,
     38.6497
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "south-sudan",
@@ -3905,16 +3905,16 @@
     "ss"
    ],
    "file": "south-sudan.valhalla.tar.gz",
-   "size": 18421495,
-   "unpackedSize": 44513280,
-   "sha256": "13009984e6f5623e1de88295296987771fb96e998f08e4181a2472bc9c7ad8ec",
+   "size": 18568781,
+   "unpackedSize": 44933120,
+   "sha256": "52a504d5bba9ebc2ee4f63a37221a1b3a26e36ab3b64c20b09b973e99df4ed9f",
    "bbox": [
     23.4249,
     3.4615,
     35.963,
     12.2394
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "spain",
@@ -3945,16 +3945,16 @@
     "gi"
    ],
    "file": "spain.valhalla.tar.gz",
-   "size": 647080411,
-   "unpackedSize": 1546311680,
-   "sha256": "7f2b77c36aa36606ac6f41e264fe64c8ad6d24d4508ee1d5a8782fc73fb45d3d",
+   "size": 648608462,
+   "unpackedSize": 1549772800,
+   "sha256": "88780990a13da18401d54ee9d7c2efef031d5ebd073723d847f4ba5c51654dc1",
    "bbox": [
     -9.779,
     35.2639,
     5.0985,
     44.1486
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "sri-lanka",
@@ -3966,16 +3966,16 @@
     "lk"
    ],
    "file": "sri-lanka.valhalla.tar.gz",
-   "size": 49519590,
-   "unpackedSize": 123228160,
-   "sha256": "2a8ac3456847bd3a10246146c3cc95a52c13d4e4d63397e910cf39421ef9047f",
+   "size": 49600349,
+   "unpackedSize": 123453440,
+   "sha256": "52b0cadac44be461f19943cd98f934c0bdcf2c8d58b39acb3b6509dfcf488551",
    "bbox": [
     79.1642,
     5.6213,
     82.6461,
     10.0715
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "sudan",
@@ -3987,16 +3987,16 @@
     "sd"
    ],
    "file": "sudan.valhalla.tar.gz",
-   "size": 88963106,
-   "unpackedSize": 252323840,
-   "sha256": "3b0a357fd2ec5db7f85646800256770e44bc1fc6328a19bae42ee40b6b8cda99",
+   "size": 89037484,
+   "unpackedSize": 252528640,
+   "sha256": "b7fee0051caf930de34605f1297488c97ee17fd7a7eb03c330d5d5b2d5d779aa",
    "bbox": [
     21.781,
     8.6537,
     39.6278,
     22.3471
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "suriname",
@@ -4008,16 +4008,16 @@
     "sr"
    ],
    "file": "suriname.valhalla.tar.gz",
-   "size": 4683198,
-   "unpackedSize": 12165120,
-   "sha256": "d5aa33aa727aec0762bc5555c0d0c37f5211fb8e52bce69326ee2e58224906ca",
+   "size": 4692966,
+   "unpackedSize": 12185600,
+   "sha256": "8f6e1eeac03b5c2be3f6e7416d435be9241dc531b2cd6bca7f7b7626f9bacf89",
    "bbox": [
     -58.0846,
     1.8168,
     -53.3282,
     7.7617
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "swaziland",
@@ -4029,16 +4029,16 @@
     "sz"
    ],
    "file": "swaziland.valhalla.tar.gz",
-   "size": 8464215,
+   "size": 8464504,
    "unpackedSize": 19988480,
-   "sha256": "4bf67813477157be029bccb342276b55192f7bededc2631cb6c159207ce42ce5",
+   "sha256": "0a2a58e7324e996b88fae12912da1a171fcfc3fef618faff349c9675096d20ea",
    "bbox": [
     30.7858,
     -27.3183,
     32.137,
     -25.7178
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "sweden",
@@ -4070,16 +4070,16 @@
     "se-z"
    ],
    "file": "sweden.valhalla.tar.gz",
-   "size": 263519551,
-   "unpackedSize": 635432960,
-   "sha256": "1a2850c34f43e557c308c98da39e72a995a21f81c6e94aa3c84a8fc7458f01ed",
+   "size": 264447363,
+   "unpackedSize": 637685760,
+   "sha256": "bd39b7d9143201555840cc9c356382890278dd99cd745e39ccb9586ef083e9fc",
    "bbox": [
     10.5414,
     55.0265,
     24.2247,
     69.0664
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "switzerland",
@@ -4091,16 +4091,16 @@
     "ch"
    ],
    "file": "switzerland.valhalla.tar.gz",
-   "size": 155499023,
-   "unpackedSize": 387860480,
-   "sha256": "ed1c679d9cfd5307b479f2444133fcede97a545a259a637ed2c6f315b8fead1b",
+   "size": 155836204,
+   "unpackedSize": 388730880,
+   "sha256": "d11a2084cff685410a9bbd202fd481857f0dfb0559fb6fee05bdb11bfebf6022",
    "bbox": [
     5.9544,
     45.8164,
     10.4958,
     47.8113
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "syria",
@@ -4112,16 +4112,16 @@
     "sy"
    ],
    "file": "syria.valhalla.tar.gz",
-   "size": 58555281,
-   "unpackedSize": 152698880,
-   "sha256": "5be5611bd5691fb40594fbc89dade8ad469f37dceb7aeb18f784a635a57efd5a",
+   "size": 58919567,
+   "unpackedSize": 153589760,
+   "sha256": "e9557145c13c8c83e457e85e7bdb1c7509b43e460fa52571ed05f8cd0e145fdc",
    "bbox": [
     35.2855,
     32.3066,
     42.3838,
     37.3224
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "taiwan",
@@ -4133,16 +4133,16 @@
     "twn"
    ],
    "file": "taiwan.valhalla.tar.gz",
-   "size": 95059255,
-   "unpackedSize": 252211200,
-   "sha256": "e51883ec471d318f58e110090cecbf611f4ad60367a80619203b5837cf6a1d74",
+   "size": 95258971,
+   "unpackedSize": 252569600,
+   "sha256": "8628d43d4cdf76290823c1f47a6cf008fc4f4b2fbed31bf95cc2c463ab2a3671",
    "bbox": [
     118.1036,
     20.728,
     122.9312,
     26.603
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "tajikistan",
@@ -4154,16 +4154,16 @@
     "tj"
    ],
    "file": "tajikistan.valhalla.tar.gz",
-   "size": 21595228,
-   "unpackedSize": 54528000,
-   "sha256": "d8faecd26a5250282ed39f4ec275199eb9c5d63e1e1ecbabccc184b6c90e2581",
+   "size": 21677374,
+   "unpackedSize": 54743040,
+   "sha256": "e1def3c895144d84763914a87c3ddaaea017d4b025e46933f134d576fc046911",
    "bbox": [
     67.3201,
     36.6637,
     75.1657,
     41.055
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "tanzania",
@@ -4175,16 +4175,16 @@
     "tz"
    ],
    "file": "tanzania.valhalla.tar.gz",
-   "size": 230866725,
-   "unpackedSize": 531015680,
-   "sha256": "67fa0e977de05603c1bf314dfbe4a5812f6b8fe6e69da4b9fdaa122964d56c33",
+   "size": 230851779,
+   "unpackedSize": 530933760,
+   "sha256": "a82b311a3ab5e837ee2c42de058d51b7be0f71c8ad0af6871cef175a3b7c6b8c",
    "bbox": [
     29.244,
     -11.7759,
     40.6949,
     -0.975
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "thailand",
@@ -4196,16 +4196,16 @@
     "th"
    ],
    "file": "thailand.valhalla.tar.gz",
-   "size": 403085126,
-   "unpackedSize": 1082583040,
-   "sha256": "e7b53e52ce659380d4f918f8fcf5935ddf762e4245d540f522d2a0903e3681d0",
+   "size": 403799104,
+   "unpackedSize": 1084549120,
+   "sha256": "9cd78486b3e374b1a21bcfd3f7a8ebd87d62343f23e25169661fd1e2dae03919",
    "bbox": [
     97.1356,
     5.5979,
     105.6392,
     20.4688
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "togo",
@@ -4217,16 +4217,16 @@
     "tg"
    ],
    "file": "togo.valhalla.tar.gz",
-   "size": 16930325,
-   "unpackedSize": 41164800,
-   "sha256": "299b61415facd242fa3b4c5a43829439e6b0dc1f5954afeb89b8f97766ec42d7",
+   "size": 17000154,
+   "unpackedSize": 41338880,
+   "sha256": "9246c19e167c361db905df10977715fc715c4677ebc0b942ea0ed5449093c19c",
    "bbox": [
     -0.1483,
     5.8925,
     1.8109,
     11.144
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "tonga",
@@ -4238,16 +4238,16 @@
     "to"
    ],
    "file": "tonga.valhalla.tar.gz",
-   "size": 986042,
+   "size": 987128,
    "unpackedSize": 2764800,
-   "sha256": "a4ac9dca5833b1cba2dffbc87ce8436985f63590f34a10d9016f7e0b836b6e9b",
+   "sha256": "a9f372df46105226e05cc76f93ff000b7188dc033095665dc065be547a4ca605",
    "bbox": [
     -178.6487,
     -25.6841,
     -171.3053,
     -14.1546
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "tunisia",
@@ -4259,16 +4259,16 @@
     "tn"
    ],
    "file": "tunisia.valhalla.tar.gz",
-   "size": 69280958,
-   "unpackedSize": 171417600,
-   "sha256": "15d6a83abde740bf2944208e0deaf7fc5c1a634aa06c50961df34a59fe674892",
+   "size": 69369842,
+   "unpackedSize": 171663360,
+   "sha256": "19db2daa129284da2ff01bf3c2bc7b3ab048bf8d971938b578b558821fe654bc",
    "bbox": [
     7.514,
     30.2086,
     12.068,
     37.7747
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "turkey",
@@ -4280,16 +4280,16 @@
     "tr"
    ],
    "file": "turkey.valhalla.tar.gz",
-   "size": 429701039,
-   "unpackedSize": 1061765120,
-   "sha256": "5763a9843a7607131dd4cf974f113cf3b39411bdede4a4f9629c2f5445c1af35",
+   "size": 431006188,
+   "unpackedSize": 1064704000,
+   "sha256": "f4c41af5ee5007ad12c61c5af24c3892ac1c2b7754f83e593ff7c2b2827553e6",
    "bbox": [
     25.524,
     35.717,
     44.8599,
     43.0748
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "turkmenistan",
@@ -4301,16 +4301,16 @@
     "tm"
    ],
    "file": "turkmenistan.valhalla.tar.gz",
-   "size": 17107035,
-   "unpackedSize": 46243840,
-   "sha256": "c017a8e26be23796c95356868564af109e31a13ab9344d6a1319bf6a38ffb738",
+   "size": 17159331,
+   "unpackedSize": 46223360,
+   "sha256": "15cfe899f64394457583e3bfe5f634d6d8493ecae1b43072f35c600595a9c4f8",
    "bbox": [
     51.8327,
     35.1236,
     66.7227,
     42.8125
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "tuvalu",
@@ -4322,16 +4322,16 @@
     "tv"
    ],
    "file": "tuvalu.valhalla.tar.gz",
-   "size": 50156,
+   "size": 50142,
    "unpackedSize": 153600,
-   "sha256": "38c99dd262968aaf5801fffdae385c88ac4c7a68803fd18b7e92293edf14a1bd",
+   "sha256": "e553db937a7f3df4b29a1e29ee20fbb449bdf18369b741cbe0850a489cf30b7d",
    "bbox": [
     -180.0,
     -13.2404,
     180.0,
     -4.0616
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "uganda",
@@ -4343,16 +4343,16 @@
     "ug"
    ],
    "file": "uganda.valhalla.tar.gz",
-   "size": 74062655,
-   "unpackedSize": 170096640,
-   "sha256": "1ebe9608b5e622f68c67076dce4db457edb327035d5561a9adc544b515009d27",
+   "size": 74225538,
+   "unpackedSize": 170506240,
+   "sha256": "86f8759e4652ef8fe9070a0fd978f60a56afa791d7fb1ad529e2f14367b0bd3f",
    "bbox": [
     29.5706,
     -1.4873,
     35.0103,
     4.2506
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "ukraine",
@@ -4388,16 +4388,16 @@
     "ua-77"
    ],
    "file": "ukraine.valhalla.tar.gz",
-   "size": 326012361,
-   "unpackedSize": 821698560,
-   "sha256": "07937485f218b156be147ed0d497acdaaf06cb578a008bf8a7dfdf39380513c1",
+   "size": 326835047,
+   "unpackedSize": 823797760,
+   "sha256": "e00dfc50e62527544eabd5590d57973c43794ba395ac54ba8c3804222fb426dc",
    "bbox": [
     22.1326,
     44.0086,
     40.2381,
     52.3865
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "united-kingdom",
@@ -4424,16 +4424,16 @@
     "gb-yorkshire-and-the-humber"
    ],
    "file": "united-kingdom.valhalla.tar.gz",
-   "size": 700073335,
-   "unpackedSize": 1863116800,
-   "sha256": "fe68c985d73bd1d46cef89dd7afee39f895d22c3e15985d6c55046b65b6dbbdf",
+   "size": 701886207,
+   "unpackedSize": 1867991040,
+   "sha256": "76967e6c2536c25f6170025b1f5488de78661b59f7768a3fdebce3f87f250500",
    "bbox": [
     -14.8585,
     49.4192,
     2.6418,
     61.1356
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "uruguay",
@@ -4445,16 +4445,16 @@
     "uy"
    ],
    "file": "uruguay.valhalla.tar.gz",
-   "size": 22074394,
-   "unpackedSize": 55142400,
-   "sha256": "309bb2692f151f0513cb166afe3ec83b9a4c5f446f511b385f69a9236d6eaa2e",
+   "size": 22103701,
+   "unpackedSize": 55203840,
+   "sha256": "32bb789ac33a2837d4ca0fa40e98c451ec531a1e3ad0c66c51e89e5a83f3f8bc",
    "bbox": [
     -58.5259,
     -36.2487,
     -52.7723,
     -30.0736
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "us-midwest",
@@ -4477,16 +4477,16 @@
     "us-wi"
    ],
    "file": "us-midwest.valhalla.tar.gz",
-   "size": 1440267799,
-   "unpackedSize": 3957780480,
-   "sha256": "3b2bf7d32e01344283b3672fcf0c235ed3397049cff9e2c193e1331c21e86257",
+   "size": 1444464980,
+   "unpackedSize": 3970304000,
+   "sha256": "e92b169a8e2a1663acfe60d0df5fe2625584c4046524a8ba5344ff881851c7d6",
    "bbox": [
     -104.0588,
     35.9851,
     -80.5052,
     49.4071
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "us-mountain",
@@ -4505,16 +4505,16 @@
     "us-wy"
    ],
    "file": "us-mountain.valhalla.tar.gz",
-   "size": 626155450,
-   "unpackedSize": 1568993280,
-   "sha256": "632c7086d4264a0ade3f54ce864112a6f9a924dabec2722f82d95c009ce0feec",
+   "size": 628465502,
+   "unpackedSize": 1574533120,
+   "sha256": "3cac498e0fa6d24448da3a94482a8e2589b19c5604315f4c05bf974a021deb7c",
    "bbox": [
     -120.0074,
     31.3266,
     -102.0355,
     49.0082
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "us-northeast",
@@ -4534,16 +4534,16 @@
     "us-vt"
    ],
    "file": "us-northeast.valhalla.tar.gz",
-   "size": 758395279,
-   "unpackedSize": 2003159040,
-   "sha256": "1c657e66391f27159b47aec543ee0ccc056da29693fab0012b76871e8fbb318d",
+   "size": 760235041,
+   "unpackedSize": 2008320000,
+   "sha256": "d5b78032a7e4c37ace0113ad0e560b38425907a72a772b417ed522c59a595f68",
    "bbox": [
     -80.5228,
     38.7429,
     -66.8716,
     47.4622
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "us-pacific",
@@ -4556,16 +4556,16 @@
     "us-hi"
    ],
    "file": "us-pacific.valhalla.tar.gz",
-   "size": 28790151,
-   "unpackedSize": 76298240,
-   "sha256": "6eca4c2c1af2e05dcda7c0b308372d7cb954d9b9f65ef16dfb318d474a6d1032",
+   "size": 28914878,
+   "unpackedSize": 76625920,
+   "sha256": "dceac6a2bf8a2a6f0b9355de184222ab753971cb72d1a9c3591f140eacfa152f",
    "bbox": [
     -180.0,
     15.921,
     180.0,
     72.9885
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "us-south-central",
@@ -4580,16 +4580,16 @@
     "us-tx"
    ],
    "file": "us-south-central.valhalla.tar.gz",
-   "size": 762478185,
-   "unpackedSize": 2078965760,
-   "sha256": "49f61746d2f25af23d6c8575244e3aa7f34e113596fa7907b1e3a3690bffd226",
+   "size": 765045843,
+   "unpackedSize": 2086256640,
+   "sha256": "034fadd267f23cd1ee26a01bc74fea83dc92283874854b99454a80419801ad84",
    "bbox": [
     -106.6494,
     25.6955,
     -88.6668,
     37.0053
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "us-south-east",
@@ -4613,16 +4613,16 @@
     "us-wv"
    ],
    "file": "us-south-east.valhalla.tar.gz",
-   "size": 1590130793,
-   "unpackedSize": 4217344000,
-   "sha256": "0a2cce2966e0f316b9ab6726a6fb59cfaec1def858dd1f3e849d9da105fbaf62",
+   "size": 1593492050,
+   "unpackedSize": 4226734080,
+   "sha256": "26cc31391e329b82bef49ed9cd8c3347149547de98129661210e5a288f0d70a3",
    "bbox": [
     -91.6586,
     24.2003,
     -73.7396,
     40.6464
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "us-virgin-islands",
@@ -4634,16 +4634,16 @@
     "vi"
    ],
    "file": "us-virgin-islands.valhalla.tar.gz",
-   "size": 1572513,
-   "unpackedSize": 4055040,
-   "sha256": "eed98fcf764ffa236bd2e2c8cc70475ca6768d1979ab0cffb73fadc94a8f303d",
+   "size": 1571178,
+   "unpackedSize": 4044800,
+   "sha256": "1aed0622511aa4ea984e1ad4d5d901d1faf2f278dcca17fb9b37cbe08baa7656",
    "bbox": [
     -65.175,
     17.2825,
     -63.9555,
     18.486
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "us-west-coast",
@@ -4657,16 +4657,16 @@
     "us-wa"
    ],
    "file": "us-west-coast.valhalla.tar.gz",
-   "size": 724254406,
-   "unpackedSize": 1906001920,
-   "sha256": "d481cd22798549999f99a2ddce2bba50dc2f910ce9aa68e11c289d649aad249e",
+   "size": 725867670,
+   "unpackedSize": 1910067200,
+   "sha256": "e86c39d74a44bad7b0dc6bec1e203455e9b6da4323315111af67f5956a052cc1",
    "bbox": [
     -126.7423,
     32.4817,
     -114.1291,
     49.0071
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "uzbekistan",
@@ -4678,16 +4678,16 @@
     "uz"
    ],
    "file": "uzbekistan.valhalla.tar.gz",
-   "size": 87557380,
-   "unpackedSize": 235714560,
-   "sha256": "451a91ed26dc818157e42059e17b3f1918890b6efb70922b4c6725c9987b464d",
+   "size": 88269060,
+   "unpackedSize": 237608960,
+   "sha256": "a4dc36dabe0103b69ab35fd47076d545bc5f17bc2d403baba4e66a0fa8be79c3",
    "bbox": [
     55.9771,
     37.1664,
     73.1746,
     45.6188
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "vanuatu",
@@ -4699,16 +4699,16 @@
     "vu"
    ],
    "file": "vanuatu.valhalla.tar.gz",
-   "size": 1163297,
-   "unpackedSize": 2764800,
-   "sha256": "8441433344dfb503d245631ce6414e0974d6b7d5f191086fdb02a6998c715c61",
+   "size": 1165936,
+   "unpackedSize": 2775040,
+   "sha256": "f84a8d01e437ad89e3d2e7592ca7e1c0e41e7878f6e4102771d05f00293cdef4",
    "bbox": [
     163.3086,
     -21.6429,
     173.6089,
     -12.2963
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "venezuela",
@@ -4720,16 +4720,16 @@
     "ve"
    ],
    "file": "venezuela.valhalla.tar.gz",
-   "size": 79908953,
-   "unpackedSize": 208988160,
-   "sha256": "0e6c88424644bee9cfe5c04a5b3fff0f78cbdb67824355d50b8b1891ff4a0ee1",
+   "size": 79967579,
+   "unpackedSize": 209121280,
+   "sha256": "b79cfbb80aa28427b135f134774bdc58112b571635aed976f87064817a57d763",
    "bbox": [
     -73.381,
     0.6217,
     -59.5147,
     15.9613
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "vietnam",
@@ -4741,16 +4741,16 @@
     "vn"
    ],
    "file": "vietnam.valhalla.tar.gz",
-   "size": 410814211,
-   "unpackedSize": 1089331200,
-   "sha256": "7232c31900f1fa9431942a662a196a81bf259103a0e6d3cf93745c83d02168e2",
+   "size": 412344448,
+   "unpackedSize": 1093068800,
+   "sha256": "5553dabd2971b1ee314c0dad74d2382a2358725b3efec7c3f7ccd0ff35e2b623",
    "bbox": [
     102.0959,
     7.3822,
     114.6423,
     23.4021
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "wallis-et-futuna",
@@ -4762,16 +4762,16 @@
     "wf"
    ],
    "file": "wallis-et-futuna.valhalla.tar.gz",
-   "size": 113081,
+   "size": 113075,
    "unpackedSize": 276480,
-   "sha256": "c7d46940ad23e91391281aeb44b95299d01c9f0be2933e47318634039501c2a3",
+   "sha256": "8e24b8a95b643b042481fc82bfdcf173e1eb5ae46ae3801865a3159af3cc05c0",
    "bbox": [
     -179.978,
     -16.2569,
     -174.1553,
     -9.0587
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "yemen",
@@ -4783,16 +4783,16 @@
     "ye"
    ],
    "file": "yemen.valhalla.tar.gz",
-   "size": 27813521,
-   "unpackedSize": 68085760,
-   "sha256": "d58361ff52a8200a8dd6444609bc7a8a0b7fa78219f98e0eb07bd8ecb960169a",
+   "size": 27895622,
+   "unpackedSize": 68249600,
+   "sha256": "851011c805b7dbfc7b3f6abfe4751d51f6548fa0cca9087cd8d1ed40fb6cdc25",
    "bbox": [
     41.0689,
     11.3677,
     55.5117,
     19.0319
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "zambia",
@@ -4804,16 +4804,16 @@
     "zm"
    ],
    "file": "zambia.valhalla.tar.gz",
-   "size": 69943002,
-   "unpackedSize": 157900800,
-   "sha256": "1398bed73e65cd59535e64410d0652bc420291be341afe816581f7622f150c55",
+   "size": 70133453,
+   "unpackedSize": 158351360,
+   "sha256": "250e72cd48c94ce4bf20ba08e2e20fedad9f2d10421c01a04b10b52a7f1f064e",
    "bbox": [
     21.9898,
     -18.0878,
     33.7177,
     -8.2395
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   },
   {
    "id": "zimbabwe",
@@ -4825,16 +4825,16 @@
     "zw"
    ],
    "file": "zimbabwe.valhalla.tar.gz",
-   "size": 44999226,
-   "unpackedSize": 96655360,
-   "sha256": "360a0ae0560ec93520ebe283c61a69a1647a10713215a60fd931421373e6530f",
+   "size": 45275277,
+   "unpackedSize": 97382400,
+   "sha256": "122d0eb79f193f0cf23e59e1068e837ce09b8f564e78b99ac4a369b98222933c",
    "bbox": [
     25.2229,
     -22.4473,
     33.0854,
     -15.5871
    ],
-   "tag": "routing-2026-11-30"
+   "tag": "routing-2026-12-31"
   }
  ]
 }
