@@ -18,8 +18,9 @@ Esat, 30.11.2026: "Dann Auto. Mach es für alle Länder wo ich bereits offline K
 
 Commands:
 - `plan --tag TAG [--only id,id]`: writes `dist/routing/plan.json` and prints `buckets=[…]` for `$GITHUB_OUTPUT`.
-- `build BUCKET`: builds the bucket's packages with docker, uploads them into the plan's release, writes
-  `dist/routing/result-<id>.json`.
+- `build ID,ID,… [--last]`: builds these packages with docker, uploads them into the plan's release, writes
+  `dist/routing/result-<id>.json`. A machine Geofabrik refuses gives up at once (see `reachable`).
+- `rest`: prints `buckets=[…]` of the planned packages without a result, for the next wave on new machines.
 - `runtime-config IN OUT`: the config the apps bundle (paths empty; the apps set `mjolnir.tile_extract`).
 - `manifest`: merges plan and results into `offline-routing.json`; packages not rebuilt keep their entries.
 
@@ -247,24 +248,43 @@ def plan(tag, only):
     unknown = sorted(set(only) - {r['id'] for r in rows})
     if unknown:
         raise SystemExit('unknown package ids: ' + ', '.join(unknown))
-    # Longest first into the emptiest bucket: the buckets end at about the same time.
-    count = min(BUCKETS, len(wanted))
-    buckets = [[] for _ in range(count)]
-    load = [0] * count
-    for row in sorted(wanted, key=lambda r: -r['osmBytes']):
-        n = load.index(min(load))
-        buckets[n].append(row['id'])
-        load[n] += row['osmBytes']
-    write(OUT / 'plan.json', {'tag': tag, 'date': tag.removeprefix('routing-'), 'packages': rows, 'buckets': buckets,
+    buckets = bucketed(wanted)
+    write(OUT / 'plan.json', {'tag': tag, 'date': tag.removeprefix('routing-'), 'packages': rows,
+                              'wanted': [r['id'] for r in wanted],
                               'notes': notes})
     missing = sorted({r['id'] for r in maps} - set(chosen))
     log(f'{len(rows)} packages for {len(chosen)} of {len(maps)} map packages, '
         f'{sum(r["osmBytes"] for r in rows if "cut" not in r) / 1e9:.1f} GB OSM data; '
-        f'building {len(wanted)} in {count} buckets')
+        f'building {len(wanted)} in {len(buckets)} buckets')
     for note in notes:
         log('note:', note)
     log('map packages without navigation:', ', '.join(missing) or 'none')
-    print('buckets=' + json.dumps(list(range(count))))
+    print_buckets(buckets)
+
+
+def bucketed(rows):
+    """Longest first into the emptiest bucket: the buckets end at about the same time."""
+    count = min(BUCKETS, len(rows))
+    buckets, load = [[] for _ in range(count)], [0] * count
+    for row in sorted(rows, key=lambda r: -r['osmBytes']):
+        n = load.index(min(load))
+        buckets[n].append(row['id'])
+        load[n] += row['osmBytes']
+    return buckets
+
+
+def print_buckets(buckets):
+    print('buckets=' + json.dumps([','.join(b) for b in buckets]))
+    print(f'count={len(buckets)}')
+
+
+def rest():
+    """What the waves before left: refused machines and failed builds."""
+    data = read(OUT / 'plan.json')
+    done = {p.stem.removeprefix('result-') for p in OUT.glob('result-*.json')}
+    missing = [r for r in data['packages'] if r['id'] in data['wanted'] and r['id'] not in done]
+    log('still missing:', ', '.join(r['id'] for r in missing) or 'none')
+    print_buckets(bucketed(missing))
 
 
 # ---------------------------------------------------------------- build
@@ -306,44 +326,59 @@ valhalla_build_extract -c /work/valhalla.json -v
 SOURCE_MIRROR = 'routing-sources'
 
 
-def mirrored(url, target):
+def mirrored(url, target, previous):
     """An extract Geofabrik's file server would not hand to GitHub's runners (India and Hungary, three runs on
     30.11.2026, every attempt refused) can lie in this repository's release `routing-sources`, under its Geofabrik
-    file name, put there from a machine Geofabrik serves. Used first when it is there."""
+    file name, put there from a machine Geofabrik serves. The last resort of the last wave (31.12.2026: it was taken
+    first, so India would have stayed at 30.11. forever), and only when it is newer than the published package."""
     name = url.rsplit('/', 1)[-1]
     try:
+        listed = subprocess.run(['gh', 'release', 'view', SOURCE_MIRROR, '--json', 'assets'], check=True, capture_output=True,
+                                text=True, timeout=120)
+        date = next((a['updatedAt'][:10] for a in json.loads(listed.stdout)['assets'] if a['name'] == name), None)
+        if date is None or date <= previous:
+            return False
         subprocess.run(['gh', 'release', 'download', SOURCE_MIRROR, '--pattern', name, '--output', str(target), '--clobber'],
                        check=True, capture_output=True, timeout=3600)
-    except (OSError, subprocess.SubprocessError):
+    except (OSError, ValueError, KeyError, subprocess.SubprocessError):
         return False
-    print(f'{name}: from the release {SOURCE_MIRROR}', flush=True)
+    log(f'{name}: from the release {SOURCE_MIRROR}, put there on {date}')
     return target.exists() and target.stat().st_size > 0
 
 
-def download(url, target):
-    """30.11.2026: one runner could not reach Geofabrik at all (curl 7, connection refused, 13 countries lost in two
-    seconds). Refused connections are retried too, with longer pauses, before a package counts as failed."""
-    if mirrored(url, target):
-        return
-    for attempt in range(6):
-        try:
-            run(['curl', '-fsSL', '--retry', '5', '--retry-delay', '20', '--retry-connrefused', '--retry-all-errors',
-                 '-A', USER_AGENT, '-o', str(target), url])
-            return
-        except subprocess.CalledProcessError:
-            if attempt == 5:
-                raise
-            time.sleep(60 * (attempt + 1))
+CURL = ['curl', '-fsSL', '--connect-timeout', '15', '-A', USER_AGENT]
 
 
-def build_one(row, tag):
+def reachable(last):
+    """Geofabrik refuses single GitHub machines altogether („curl: (7) Failed to connect“), and waiting on the same
+    machine does not help (26.12.2026: 31 of 199 road packs). So a refused machine gives up after three tries in half a
+    minute and its packages run on a new one; the last wave keeps trying for about half an hour."""
+    pauses = [5, 10] + ([60, 120, 300, 600, 600] if last else [])
+    for pause in pauses + [None]:
+        if subprocess.run([*CURL, '--max-time', '120', '-o', os.devnull, INDEX.replace('index-v1', 'index-v1-nogeom')]).returncode == 0:
+            return True
+        if pause is not None:
+            time.sleep(pause)
+    return False
+
+
+def download(url, target, last, previous):
+    try:
+        run([*CURL, '--retry', '6' if last else '2', '--retry-delay', '60' if last else '10', '--retry-all-errors',
+             '--speed-limit', '20000', '--speed-time', '120', '-o', str(target), url])
+    except subprocess.CalledProcessError:
+        if not last or not mirrored(url, target, previous):
+            raise
+
+
+def build_one(row, tag, last, previous):
     work = WORK / row['id']
     if work.exists():
         run(['rm', '-rf', str(work)])
     work.mkdir(parents=True)
     started = time.time()
     if 'cut' in row:
-        download(row['source'], work / 'whole.osm.pbf')
+        download(row['source'], work / 'whole.osm.pbf', last, previous)
         write(work / 'cut.geojson', {'type': 'Feature', 'properties': {}, 'geometry': row['cut']})
         run(['osmium', 'extract', '-p', str(work / 'cut.geojson'), '-s', 'smart', '--overwrite',
              '-o', str(work / 'data.osm.pbf'), str(work / 'whole.osm.pbf')])
@@ -352,12 +387,12 @@ def build_one(row, tag):
         parts = []
         for n, url in enumerate(row['source']):
             parts.append(work / f'part{n}.osm.pbf')
-            download(url, parts[-1])
+            download(url, parts[-1], last, previous)
         run(['osmium', 'merge', '--overwrite', '-o', str(work / 'data.osm.pbf')] + [str(p) for p in parts])
         for part in parts:
             part.unlink()
     else:
-        download(row['source'], work / 'data.osm.pbf')
+        download(row['source'], work / 'data.osm.pbf', last, previous)
     (work / 'build.sh').write_text(BUILD_SCRIPT, encoding='utf-8')
     run(['docker', 'run', '--rm', '--user', f'{os.getuid()}:{os.getgid()}', '-e', 'HOME=/work',
          '-v', f'{work}:/work', '-w', '/work', VALHALLA_IMAGE, 'bash', '/work/build.sh', row['id']],
@@ -384,19 +419,27 @@ def build_one(row, tag):
     run(['rm', '-rf', str(work)])
 
 
-def build(bucket):
+def build(ids, last):
     data = read(OUT / 'plan.json')
     rows = {r['id']: r for r in data['packages']}
+    published = {p['id']: p['tag'].removeprefix('routing-') for p in read(CATALOG)['packages']} if CATALOG.exists() else {}
+    if not reachable(last):
+        # In the last wave the mirror may still have them.
+        log('Geofabrik refuses this machine' + ('' if last else ', left for the next wave: ' + ', '.join(ids)))
+        if not last:
+            return
     failed = []
-    for package_id in data['buckets'][bucket]:
+    for package_id in ids:
         try:
-            build_one(rows[package_id], data['tag'])
+            build_one(rows[package_id], data['tag'], last, published.get(package_id, ''))
         except (subprocess.CalledProcessError, SystemExit) as error:
             log(f'{package_id} FAILED: {error}')
             failed.append(package_id)
             run(['rm', '-rf', str(WORK / package_id)])
     if failed:
-        raise SystemExit('failed: ' + ', '.join(failed))
+        log('failed: ' + ', '.join(failed))
+        if last:
+            raise SystemExit(1)
 
 
 # ---------------------------------------------------------------- config and manifest
@@ -452,7 +495,9 @@ def main():
     p.add_argument('--tag', required=True)
     p.add_argument('--only', default='')
     p = sub.add_parser('build')
-    p.add_argument('bucket', type=int)
+    p.add_argument('ids')
+    p.add_argument('--last', action='store_true')
+    sub.add_parser('rest')
     p = sub.add_parser('runtime-config')
     p.add_argument('source')
     p.add_argument('target')
@@ -461,7 +506,9 @@ def main():
     if args.command == 'plan':
         plan(args.tag, {i.strip() for i in args.only.split(',') if i.strip()})
     elif args.command == 'build':
-        build(args.bucket)
+        build([i for i in args.ids.split(',') if i], args.last)
+    elif args.command == 'rest':
+        rest()
     elif args.command == 'runtime-config':
         runtime_config(args.source, args.target)
     else:
