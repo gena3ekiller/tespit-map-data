@@ -49,7 +49,10 @@ Fixed speed camera data for the Tespit app, built from OpenStreetMap.
 - **`offline_routing/valhalla-runtime.json`:** the Valhalla config the apps bundle (paths empty, they set
   `mjolnir.tile_extract`).
 - **Built by** `.github/workflows/offline-routing.yml` (started by hand, about 84 GB of OSM data, 20 parallel jobs)
-  with `build_offline_routing.py`. Nothing is built on a Mac.
+  with `build_offline_routing.py`. Nothing is built on a Mac. Geofabrik refuses some of GitHub's machines for hours:
+  such a machine gives up after 15 seconds, and what is still missing goes to other machines in a second and third
+  wave. Only the last wave may fall back on the release `routing-sources`, and only if its extract is newer than the
+  published package.
 
 Code: MIT. Data: ODbL 1.0.
 
