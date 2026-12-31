@@ -8,13 +8,14 @@ Ergebnis: raw/osm_FR_roads.json (alle Kacheln zusammengeführt, jeder Weg einmal
 Wöchentlich: Jede Kachel merkt sich ihre Blitzer (`<Kachel>.ids.json`); nur Kacheln mit neuen Blitzern werden
 neu geladen.
 """
-import json, time, urllib.parse, urllib.request
+import datetime, json, time, urllib.parse, urllib.request
 from pathlib import Path
 
 B = Path(__file__).resolve().parent
 # Hauptserver und ein zweiter öffentlicher Server; die Versuche wechseln sich ab (der Hauptserver ist oft voll).
 URLS = ['https://overpass-api.de/api/interpreter', 'https://overpass.private.coffee/api/interpreter']
 TILE = 1.0
+MAX_AGE_DAYS = 3
 QUERY = """[out:json][timeout:600];
 node["highway"="speed_camera"]({s},{w},{n},{e})->.c;
 (
@@ -26,13 +27,26 @@ out body geom qt;
 """
 
 
+def checked(body):
+    """31.12.2026: der Ausweichserver lieferte Strassen mit dem Stand vom Mai bis Juli 2026, und sie blieben monatelang
+    in raw/ liegen. Wie in fetch_osm.py zählt eine Antwort nur mit frischem OSM-Stand und ohne Abbruchvermerk."""
+    answer = json.loads(body)
+    base = answer.get('osm3s', {}).get('timestamp_osm_base', '')
+    age = datetime.datetime.now(datetime.timezone.utc) - datetime.datetime.fromisoformat(base.replace('Z', '+00:00'))
+    if age.days >= MAX_AGE_DAYS:
+        raise ValueError(f'veralteter Stand {base}')
+    if answer.get('remark'):
+        raise ValueError(f'unvollständig: {answer["remark"][:120]}')
+    return answer
+
+
 def fetch(query, attempts=5):
     data = urllib.parse.urlencode({'data': query}).encode()
     request = lambda attempt: urllib.request.Request(URLS[attempt % len(URLS)], data=data, headers={'User-Agent': 'Tespit-Kartendaten/1 (wöchentlich, github.com/gena3ekiller/tespit-map-data)'})
     for attempt in range(attempts):
         try:
             with urllib.request.urlopen(request(attempt), timeout=900) as reply:
-                return json.loads(reply.read())
+                return checked(reply.read())
         except Exception as error:  # noqa: BLE001
             print('  Versuch', attempt + 1, 'fehlgeschlagen:', error, flush=True)
             time.sleep(30 * (attempt + 1))
@@ -47,14 +61,16 @@ def fetch_tile(s, w, size):
     if size <= 0.2:
         raise SystemExit('Kachel nicht ladbar')
     half = size / 2
-    elements = {}
+    elements, bases = {}, []
     for ds in (0, half):
         for dw in (0, half):
             print(f'  Viertel ({s + ds}, {w + dw}, {half}°)', flush=True)
-            for element in fetch_tile(s + ds, w + dw, half)['elements']:
+            answer = fetch_tile(s + ds, w + dw, half)
+            bases.append(answer['osm3s']['timestamp_osm_base'])
+            for element in answer['elements']:
                 elements[element['id']] = element
             time.sleep(5)
-    return {'elements': list(elements.values())}
+    return {'osm3s': {'timestamp_osm_base': min(bases)}, 'elements': list(elements.values())}
 
 
 if __name__ == '__main__':
